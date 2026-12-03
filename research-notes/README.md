@@ -12,6 +12,10 @@ the registered pilot (`pilot/`). Recorded Dec 2 2026.
   - a genesis and literature log;
   - Gemini's own adversarial review of that spec.
 
+- [`alignment-approaches-as-benchmarks.md`](alignment-approaches-as-benchmarks.md) covers Constitutional AI,
+  deliberative alignment, debate and scalable oversight, and corrigibility, each as a benchmark for the axiom. It
+  includes a proposed design for the training arms. Source: Apollo Research, *Loss of Control*, ch. 3.
+
 ## Evaluation references
 
 ### METR, *Frontier Risk Report (February to March 2026)*, May 19 2026
