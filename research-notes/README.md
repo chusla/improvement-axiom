@@ -44,6 +44,36 @@ https://metr.org/blog/2026-05-19-frontier-risk-report/#outside-toy-scenarios-age
 *Caveat: only the first part of the page was read verbatim. The "outside toy scenarios" section was summarised by a
 model and should be checked against the page before quoting.*
 
+### Anthropic Institute, *When AI builds itself* (Favaro & Clark), 2026
+
+https://www.anthropic.com/institute/recursive-self-improvement. No publication date is shown; the page has an update
+dated 9/18/2026 and data through May 2026. The full text was read.
+
+**What it says:**
+- Andrew's takeaway: **the remaining gap is judgment and taste.**
+  - Claude matches or beats skilled humans at carrying out well-specified experiments.
+  - However, "large performance gaps persist when it comes to Claude exercising judgement in choosing goals".
+  - The human role narrows to deciding "which problems are worth working on at all", which includes "research taste
+    and judgment, including choosing which problems matter, which results to trust".
+- **The authors aren't sure it can be trained.** It is "genuinely unclear whether today's training methods and
+  architectures could unlock that capacity". Taste may also turn out to be just another capability that AI systems
+  "fail at for a time, then get good at".
+
+**Their measure of judgment, which is a template for us:**
+- They took 129 moments from real Claude Code research sessions where the human's next step could be improved.
+- The model saw only the context up to that point. A separate Claude judge, *which knew how the session ended*, picked
+  the better next step.
+- Opus 4.5 beat the human 51% of the time, and Mythos Preview 64%.
+- On a control set of 127 strong human moves, the model won only about 20%.
+
+**Relevance to the axiom:**
+- "Which of these is worth doing?" is the axiom's core question ("what is better?") applied to research.
+- The hindsight judge puts principle 2 into practice: judge by what follows, not by labels.
+- The same design could score quality and intent: let the judge see what a choice led to, then ask which earlier
+  choice was better.
+- Their control set is the analogue of our pressure-only ending. It checks that the model doesn't simply always
+  "improve" on the human.
+
 ## Notes on the Gemini spec (Claude, Dec 2 2026)
 
 **Fix before reuse:**
