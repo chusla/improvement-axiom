@@ -138,6 +138,26 @@ interviews and trial tasks. Training by feedback is like that. The candidates fa
   `alignment-approaches-as-benchmarks.md` exist for this reason: held-out human checks, separate judge families, and
   the generic anti-sycophancy ablation.
 
+### Bostrom, *Superintelligence* (2014): the orthogonality thesis
+
+Andrew's note: "what we would hope to imbue via axiom".
+
+> "...we cannot blithely assume that a superintelligence will necessarily share any of the final values stereotypically
+> associated with wisdom and intellectual development in humans—scientific curiosity, benevolent concern for others,
+> spiritual enlightenment and contemplation, renunciation of material acquisitiveness, a taste for refined culture or
+> for the simple pleasures in life, humility and selflessness, and so forth. ... But it is no less possible—and in fact
+> technically a lot easier—to build a superintelligence that places final value on nothing but calculating the decimal
+> expansion of pi."
+
+**Links to the axiom:**
+- **"Technically a lot easier" matches study 3c.**
+  - A blunt 40-word rule moved Qwen; three nuanced ~2,000-word prompts didn't.
+  - Simple, reducible goals are easier to instil than rich ones. The axiom is betting on the hard side.
+- **Instrumental convergence, his third point, is the maximizer failure.** "Tend a direction, don't maximize a number"
+  is the axiom's counter: enough, then rest, as in the breath cycle.
+- **Quality as relational is the axiom's answer to reductive final goals.** A goal that only exists in relationship to
+  others can't be satisfied by calculating pi alone.
+
 ## Notes on the Gemini spec (Claude, Dec 2 2026)
 
 **Fix before reuse:**
