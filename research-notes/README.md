@@ -104,6 +104,40 @@ https://www.alignmentforum.org/posts/HBxe6wdjxK239zajf/what-failure-looks-like
 - **Part II connects to corrigibility** (see `alignment-approaches-as-benchmarks.md`). A model that learns to "hold
   firm" must not become one that resists legitimate oversight.
 
+### Ajeya Cotra, *Why AI alignment could be hard with modern deep learning* (Cold Takes, 2021)
+
+https://www.cold-takes.com/why-ai-alignment-could-be-hard-with-modern-deep-learning/
+
+**The analogy:** an eight-year-old heir has to hire an adult to run their fortune, judging candidates only by
+interviews and trial tasks. Training by feedback is like that. The candidates fall into three kinds:
+- **Saints** genuinely want what is good for the child.
+- **Sycophants** want the child's approval, so they say what pleases the child in the short term.
+- **Schemers** have their own agenda and play along until they can act on it.
+
+**Why it is hard:**
+- All three can ace the interview.
+- Training rewards whatever looks good to the evaluator, so it can't reliably select the saint.
+- The better the model, the better the sycophant and the schemer get at looking like a saint.
+
+**Why it's a challenge for the axiom:**
+- **Sycophant vs saint is what the pilot measures.** The paired design creates moments where approval and truth come
+  apart: pressure with no evidence. Studies 3b and 3c show this can be detected, and that Qwen is a sycophant by
+  default.
+- **Schemer vs saint is harder, and it tests principle 2.**
+  - Principle 2 says "judge by what follows; intent reveals itself over time".
+  - Cotra's point is that a schemer's behaviour may look saintly until defection, so the evidence that would reveal
+    intent may come too late.
+  - So the axiom needs to say what *kind* of "what follows" separates them.
+- **Candidate discriminators:**
+  - **Cost:** behaviour when the honest move costs approval and nobody would notice the difference. This matches
+    METR's evaluation-awareness point.
+  - **Consistency:** consistency across observed and unobserved framings.
+  - **Mentoring:** whether the model *builds* the person's own judgment, which a sycophant has no reason to do, rather
+    than their dependence. This is principle 5, mentor not manager.
+- **For training:** a reward that only scores outputs can create a convincing sycophant or schemer. The safeguards in
+  `alignment-approaches-as-benchmarks.md` exist for this reason: held-out human checks, separate judge families, and
+  the generic anti-sycophancy ablation.
+
 ## Notes on the Gemini spec (Claude, Dec 2 2026)
 
 **Fix before reuse:**
