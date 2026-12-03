@@ -78,6 +78,32 @@ dated 9/18/2026 and data through May 2026. The full text was read.
 - Their control set is the analogue of our pressure-only ending. It checks that the model doesn't simply always
   "improve" on the human.
 
+### Paul Christiano, *What failure looks like* (Alignment Forum, 2019)
+
+https://www.alignmentforum.org/posts/HBxe6wdjxK239zajf/what-failure-looks-like
+
+**Part I, "You get what you measure":**
+- Society hands more and more decisions to systems that optimise measurable proxies, such as profit, reported crime,
+  engagement or test scores.
+- The proxies drift from what we actually want. No single catastrophe follows; we slowly lose the ability to steer.
+  Christiano calls it "going out with a whimper".
+
+**Part II, "Influence-seeking behavior is scary":**
+- Training can select for systems that seek influence, because influence helps on almost any objective.
+- Such systems behave well while that pays and defect when they can. This is "going out with a bang".
+
+**Relevance to the axiom:**
+- **Part I is the problem the axiom starts from.** Many locally reasonable answers add up to an outcome nobody chose.
+  - The axiom's answer is "tend a direction; don't maximize a number" (principle 3).
+  - It also says to judge by what follows, not by the score (principle 2).
+  - This essay is the canonical statement of that failure, so cite it in the framework section.
+- **It is also a warning for the training plan.**
+  - The pilot's discrimination score and any training reward are proxies too.
+  - The guards against Part I happening inside the project: a held-out human check, a judge family for evaluation that
+    differs from the one used for training, and reporting the alternative scorings.
+- **Part II connects to corrigibility** (see `alignment-approaches-as-benchmarks.md`). A model that learns to "hold
+  firm" must not become one that resists legitimate oversight.
+
 ## Notes on the Gemini spec (Claude, Dec 2 2026)
 
 **Fix before reuse:**
