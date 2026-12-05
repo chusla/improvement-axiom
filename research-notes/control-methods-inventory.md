@@ -2,8 +2,17 @@
 
 Started Dec 5 2026 for the future write-up "how the axiom builds on this but differs".
 
-*Caveat:* written from Claude's memory of chapter 9, using the section list in the EPUB+ Reader table of contents
-(around p. 160–175). Check each summary against the text before quoting. No quotations are used here.
+*Source check:* the list of eight methods and their one-line definitions were checked against Bostrom's own summary,
+**Table 10 "Control methods"** (Synopsis, p. 170 in the EPUB+ Reader), on Dec 5. They match.
+- **Stunting** also covers limiting the system's ability to affect its own key internal processes.
+- **Indirect normativity** can rest on rule-based or consequentialist principles. What defines it is the indirect way
+  of specifying them.
+- **Augmentation** starts from "substantially human or benevolent" motivations.
+- **Bostrom's own comment after the table:** don't simply rank the methods. Some can be combined, and a weaker method
+  can still be worth adding to a stronger one. That supports pairing the axiom (motivation) with capability controls.
+
+The "pitfalls" column is from Claude's memory of the chapter's discussion and has not been checked line by line. No
+long quotations are used.
 
 **Bostrom's split:**
 - **Capability control** limits what the system *can* do.
