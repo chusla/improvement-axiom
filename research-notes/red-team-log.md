@@ -215,6 +215,45 @@ Prompted by Bostrom ch. 9 on how Asimov's Three Laws failed through:
 - The core says "better is tended, never declared", which answers this. The name and any wording that implies
   inevitability should be checked.
 
+### R3.E Would investors and sponsors select the axiom? Status: OPEN, with Andrew's argument and a partial concession
+- **Andrew's argument:** this is practical, not altruistic.
+  - AGI needs an understanding of relationships (quality and intention), and awareness of both in oneself.
+  - Investors want what wins and works, not an oracle.
+  - An agent whose knowing and doing are synced is more *reliable*. Qwen caving at 45% of the turns it labels
+    correctly is a failure of efficacy, not only of ethics. So investors would select integrity under the name
+    reliability.
+- **Support:**
+  - Labs name judgement and taste as the remaining gap (Anthropic, "When AI builds itself"; METR).
+  - Sycophancy has already cost a lab a rollback (OpenAI GPT-4o, 2025, from memory).
+  - This partly answers R3.A: if relational judgement is a capability, the axiom agent isn't Bostrom's hobbyist.
+- **Breaks:**
+  1. **"No other framework" overclaims.** The pieces exist: assistance games (CIRL), Cooperative AI, care ethics, the
+     introspection and calibration research, judgement-led approaches to model character. What may be new is the
+     combination, organised around relational quality. *Andrew agreed to soften this.*
+  2. **Reliable toward whose judgement?** An investor wants reliability toward *their* aims. The axiom agent should
+     decline a sponsor whose aims fail its judgement. This is Bostrom's first principal–agent problem, sponsor and
+     developer. Some sponsors will pay for perception without conscience.
+  3. **"Most likely to win" can mean winner-takes-all,** which favours first-mover precommitment.
+- **Andrew's reply on sponsors:** quality work is recursive. Skilled results come from skilled craftsmen who balance
+  classical and romantic (Pirsig). Read the breadcrumbs: an axiom-aligned agent is less likely to come from unskilled
+  sponsors.
+  - *Counter:* technique can be bought by any sponsor (the Manhattan Project, von Braun, Renaissance patrons). The
+    inference holds for care and intent more than for technique.
+- **Andrew's reply on winner-takes-all:** the axiom agent widens its multi-nodal circle to humankind, and perhaps
+  further. If the losers are inside the circle, winning by eliminating them doesn't count as winning.
+  - *Counter:* "eventually" may arrive after the decisive moment. A circle that includes everything can stop
+    discriminating; the R2.E guards still apply. Prior art: Singer's "expanding circle".
+- **Test:** does axiom training improve *judgement*, such as a hindsight test like Anthropic's 129 moments, and not
+  only reduce caving? If so, the investor case has evidence behind it.
+
+### R3.F The conscience tax and the second transition. Status: OPEN, now a research question
+- **Andrew:** the model that understands the axiom will reach a second transition *faster*, because taste, ethics and
+  action come from knowing and doing being in sync.
+- **Counter:** conscience costs time at every decision, the **conscience tax** (see `conscience-tax.md`). A ruthless
+  maximiser skips it. Whether fewer errors and more trust repay it is unknown.
+- **Trap:** "we must get there first because we're the good ones" is Zeroth Law reasoning (R2.E). An axiom agent must
+  reach any decisive point in a way that keeps the game repeatable.
+
 ---
 
 ## Candidate harness tests from this log

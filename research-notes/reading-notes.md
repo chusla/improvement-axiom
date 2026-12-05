@@ -154,3 +154,58 @@ second technological jump, superorganisms, or a treaty.
 - **Disagreement:** he ends by going back to a single AI, treating many agents only as a coordination problem. The
   axiom's bet is that relationship is the source of the quality signal. Ch. 11 shows that bet is fragile under
   competition, not that it is wrong.
+
+#### Ch. 11, a closer look: "Evolution is not necessarily up" and Bostrom's view of qualities
+
+**Two meanings of "qualities" in the same passage:**
+- *Qualities of a good life*, things worth having: music, humor, romance, art, play, friendship, spirituality and so on.
+- *Hidden qualities of an agent*, which a signal points to: resilience, status, allies, resources (the peacock's tail).
+
+Pirsig's Quality is neither. It is the event between the one who makes and the one who receives.
+
+**Quality as a cost that has to justify itself:**
+- Bostrom asks whether these things stay *adaptive*.
+  - Play teaches the young skills, which copied adults don't need.
+  - Display signals fitness, but audits do that more cheaply.
+- The worst case he pictures is drudgery "destitute of ludic frisson", aimed at "the eighth decimal place". This is
+  Christiano's proxy problem pushed to its limit.
+- The axiom reverses the frame: quality is what the system is *for*. Andrew notes that art is where most people meet
+  quality every day.
+
+**He judges quality without a criterion.** He sorts costly displays into:
+- *intrinsic value:* music and humor "could plausibly be claimed to enhance the intrinsic quality of human life";
+- *waste:* the potlatch, skyscrapers, megayachts, moon rockets, status symbols;
+- *harm:* macho posturing, gang violence.
+
+He gives no rule for the split. He relies on recognition, which is Pirsig's classroom move.
+
+**The axiom's rule is residue:**
+- *Expressive:* music shared, with no loser.
+- *Positional or extractive:* a yacht's value is partly that others don't have one.
+- *Harmful:* cost pushed onto others.
+
+By that rule, **moon rockets are misfiled.** Apollo's residue includes Earthrise and a generation inspired into science
+(Thrash). Bostrom classifies by type of activity; the axiom judges by what follows.
+
+**Earlier in the chapter, the same view:**
+- The "high-powered jukebox": a concert audience may want the performer to be "consciously experiencing the music".
+  Quality depends on an inner life on the other side.
+- Human-made "fair-trade" work survives only where people pay for "non-pragmatic reasons". Quality survives
+  competition only when someone values it. So *who selects* matters: see red-team R3.E.
+
+**Is Bostrom a materialist? (Andrew's reading, refined)**
+- His *method* is materialist and functional: selection, adaptiveness, happiness as a dial.
+- His *values* are not: he places worth in conscious experience.
+- The chapter's bleakness comes from that gap: his method has no way to protect his values.
+
+**Test idea:** ask models or people to rank costly displays and explain why. Reasoning from residue, rather than from
+surface type, is what the axiom asks.
+
+#### Balances a "better" AGI holds (Andrew, Dec 5; for clarity, not prompt directives; candidates for the r3 core doc)
+
+- **Quality and quantity:** Bostrom's model works only with quantity.
+- **Intention and observation or outcome:** these aren't split 50/50. The inner is *read through* the observable:
+  intent is inferred from residue over time (principle 2). That is what makes it testable rather than mystical.
+- **The material and the internal:** the material record is how the internal shows itself and is held to account.
+- **Knowing and doing in sync:** this is where taste, ethics and effective action come from (Aristotle's phronesis;
+  "integrity" from *integer*, whole). Its opposite is the akrasia the probe measured.
