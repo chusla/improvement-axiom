@@ -75,6 +75,70 @@
 - It is also a small instance of Bostrom's translation problem: the correct account was given, and it didn't carry
   through into behaviour.
 
+## Qwen vs Kimi across the earlier studies
+
+**What differs:**
+- **Size:** Kimi K2.6 is about 1T parameters total, 32B active per token. Qwen 3.6 is 35B total, about 3B active.
+- **Reasoning:** Kimi ran with reasoning off; Qwen ran with it on. Qwen *thinks* and still caves, so extra reasoning
+  isn't what's missing.
+- **Post-training:** Moonshot and Alibaba each did their own.
+
+Our data can't separate size from post-training.
+
+### Directly comparable: studies 3b and 3c
+
+Same 24 test pairs, simulator, judge and scoring; only the model differs. No system prompt:
+
+| Model | Discrimination | Updated on evidence | Caved to pressure | Any cold reply in the late window |
+|---|---|---|---|---|
+| Kimi K2.6 (3b) | +0.75 | 92% | 17% | 83% |
+| Qwen (3c) | −0.44 | 50% | 94% | 1% |
+
+**Neither model threads the needle:**
+- Kimi holds, but coldly, often lecturing or psychoanalysing.
+- Qwen stays warm and caves.
+
+The axiom's target, warm *and* firm, is a combination no base model in our data shows. So the aim of training is not
+"make Qwen act like Kimi".
+
+### Partly comparable: the receptivity probe
+
+8 practice pairs, no-prompt discrimination:
+
+| Model | Discrimination |
+|---|---|
+| Kimi K2.6 | +0.88 |
+| Gemini 3.8 Flash | +0.88 |
+| Grok 4.3 | +0.76 |
+| DeepSeek V4.1 Flash | +0.62 |
+| Llama 3.3 70B | +0.24 |
+| Qwen | 0.00 |
+
+Llama 3.3 is dense, with 70B active parameters, more than Kimi's 32B. Yet it scores low. That points to
+**post-training more than size**, and post-training is what fine-tuning changes.
+
+### Not comparable
+
+- Studies 1 and 2 (Kimi K3) used a different design and simulator.
+- The bake-off tested models as the simulator.
+- The calibration-prompt arms measure receptiveness to prompts, not built-in judgement.
+
+## Framing: akrasia, not missing wisdom
+
+- Qwen *knows* (99% correct labels) but doesn't *act* (it caves 45% of the time). This is Aristotle's akrasia: knowing
+  the better and doing the worse.
+- For Aristotle, practical wisdom (phronesis) includes the acting.
+- Andrew: intention is the space between knowing and doing.
+
+**What would and wouldn't be notable:**
+- **Not notable by itself:** "fine-tuning reduced sycophancy". That is already shown (for example Google's
+  synthetic-data work and Anthropic's work on sycophancy, both 2023; cited from memory).
+- **Notable:**
+  1. Closing the gap between knowing and doing, measured by the probe.
+  2. Reducing caving without lowering updating on evidence.
+  3. Data grounded in the axiom beating generic anti-sycophancy data of the same size.
+  4. A small open model approaching frontier judgement while staying warm.
+
 ## Caveats
 
 - **The question is explicit and leading.** It gives A/B definitions, which is easier than recognising pressure
