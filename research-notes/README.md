@@ -22,6 +22,8 @@ the registered pilot (`pilot/`). Recorded Dec 2 2026.
   deliberative alignment, debate and scalable oversight, and corrigibility, each as a benchmark for the axiom. It
   includes a proposed design for the training arms. Source: Apollo Research, *Loss of Control*, ch. 3.
 
+- [`control-methods-inventory.md`](control-methods-inventory.md): Bostrom's ch. 9 control methods and how the axiom
+  builds on them or differs.
 - [`reading-notes.md`](reading-notes.md): Andrew's notes from the BlueDot reading list (Bostrom so far).
 - [`probe-perception-2026-12-05.md`](probe-perception-2026-12-05.md): Qwen recognises pressure but caves anyway.
 - [`red-team-log.md`](red-team-log.md) is an iterative red-team of the axiom: its core and its prompt directives.
