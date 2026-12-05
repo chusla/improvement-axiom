@@ -1,5 +1,11 @@
 # Research notes
 
+> **Barrier for prompt authors.** If you are writing or revising an axiom system prompt (axiom-r3 or later), do not
+> read this folder or `pilot/`. They contain pilot results, test designs and red-team cases. Reading them would
+> contaminate future test rounds.
+> - Prompt authors get only a separate core-and-principles document, which will be kept outside the test material.
+> - Andrew decided this on Dec 5 2026, to keep future rounds valid.
+
 Working notes and outside references for the next phase: training the axiom into an open-weight model. Not part of
 the registered pilot (`pilot/`). Recorded Dec 2 2026.
 
