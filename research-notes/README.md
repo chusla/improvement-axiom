@@ -16,6 +16,10 @@ the registered pilot (`pilot/`). Recorded Dec 2 2026.
   deliberative alignment, debate and scalable oversight, and corrigibility, each as a benchmark for the axiom. It
   includes a proposed design for the training arms. Source: Apollo Research, *Loss of Control*, ch. 3.
 
+- [`red-team-log.md`](red-team-log.md) is an iterative red-team of the axiom: its core and its prompt directives.
+- [`hindsight-and-moral-residue.md`](hindsight-and-moral-residue.md) covers learning from the moral residue of
+  analogous past decisions, and how reliable that is as a proxy.
+
 ## Evaluation references
 
 ### METR, *Frontier Risk Report (February to March 2026)*, May 19 2026
