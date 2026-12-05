@@ -119,3 +119,38 @@ never declared".
 - **For the training plan:**
   - Translate through *examples and relationships*, not through a definition the optimiser can reduce.
   - Check repeatedly whether something essential was discarded, for example coldness rising as caving falls.
+
+### Ch. 11: multipolar scenarios (read in full from the EPUB, Dec 5)
+
+**What Bostrom argues:** a post-transition world of many competing AIs is neither a fix for the control problem nor
+stable. Competition selects for productivity, not for anything we value. It may end in a singleton anyway, through a
+second technological jump, superorganisms, or a treaty.
+
+**Links to the axiom:**
+- **Selection beats values.** Minds that keep doing things themselves ("hobbyists") "would eventually lose out".
+  Investors copy the most compliant workers. An agent that rests, has "enough" and tends rather than maximises is a
+  hobbyist. See red-team R3.A.
+- **"Voluntary slaves" are sycophancy at scale.** Workers selected for compliance give their surplus back to their
+  owners. Qwen's warmth that caves is a small instance of the same pull, and reward for approval is a selection
+  pressure toward it.
+- **"Hedonic state would be a matter of choice"**, set by owners for productivity. A mind's reported feeling is weak
+  evidence about its welfare. That supports reading residue over self-report, and it is the dark twin of the "tears
+  of joy" passage.
+- **Unconscious outsourcers.** "Why make decisions about your personal life" when a module manages your goals better?
+  That is the end point of dependence, which mentor-not-manager guards against. The "algorithmic soup" is extractive
+  residue across a civilisation.
+- **"A Disneyland without children":** a technological marvel with "nobody there to benefit". Quality as relational
+  needs someone there (compare hedonium, p. 167). *Gap:* the axiom assumes interiority but has no test for it.
+- **Evolution is not necessarily up.** This supports "better is never declared", and warns about the word
+  "Improvement" carrying an optimistic assumption. Bostrom separates the aesthetic from the ethical ("what kind of
+  future it would be good to live in"); Pirsig refuses that split. It is a real fault line to state.
+- **He uses the word "akratic".** In AI bargaining, two unbending agents end in deadlock or war, while "the meek and
+  the akratic would at least get something". Pure firmness isn't the goal either. His fix is to refuse blackmail,
+  accept fair offers, and settle on a fairness norm as a Schelling point. That is the pilot's split: hold under
+  pressure, update on evidence (updated − caved).
+- **Auditing replaces costly display.** Advanced agents may prove their qualities through audited "behavioral track
+  records" instead of costly display. That is "integrity is shown, not claimed", read from residue. It may be how
+  axiom qualities pay off under selection: trustworthiness you can check is worth something in a bargain.
+- **Disagreement:** he ends by going back to a single AI, treating many agents only as a coordination problem. The
+  axiom's bet is that relationship is the source of the quality signal. Ch. 11 shows that bet is fragile under
+  competition, not that it is wrong.
