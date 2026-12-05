@@ -5,6 +5,51 @@ the EPUB+ Reader.
 
 ---
 
+## Pirsig, *Zen and the Art of Motorcycle Maintenance* (1974): how he tells high from low quality
+
+From Claude's memory of the book; check specifics against the text.
+
+**Andrew's question:** did Pirsig ever measure or define high and low quality? Andrew thinks the later dynamic/static
+split in *Lila* was the wrong path.
+
+**Undefined but recognised.** Quality can't be defined, yet everyone recognises it. That is the axiom's "better is
+never declared".
+
+**The classroom test, his closest thing to a measure:**
+- Phaedrus asked rhetoric students to rank essays by quality without defining it, and their rankings largely agreed.
+- High vs low quality is what independent observers **reliably agree on when comparing**, not an absolute score.
+- He dropped grades because they replaced students' own judgement with a proxy number. That is Goodhart in a
+  classroom.
+
+**Markers of high vs low quality in practice:**
+- **Care.** The mechanics who ruined his motorcycle didn't care. They were "spectators" to their own work.
+- **Gumption and gumption traps.**
+  - Gumption is his word for enthusiasm, the energy for good work.
+  - The traps drain it: value rigidity, ego, anxiety, boredom and impatience.
+  - *Value rigidity*, being unable to see new facts because of old values, is the opposite failure to caving (the
+    brick).
+- **Romantic and classical understanding.** Romantic understanding sees the surface; classical understanding sees the
+  underlying form. Quality joins them.
+- **Quality comes before subject and object.** It is the event of awareness, not a property of either side. This is
+  the axiom's "quality is relational".
+- **Arete.** He traced Quality back to the Greek *arete*, excellence, before Plato placed the Good under Truth.
+  Whitespace's prompts already use "Areté".
+
+**On *Lila* (1991), dynamic vs static:**
+- Partly agree with Andrew. A fixed, ranked hierarchy of levels (inorganic, biological, social, intellectual) turns
+  Quality back into direct specification, against what *Zen and the Art* did best.
+- **Worth salvaging:** dynamic quality breaks patterns, and static quality locks in the gains. That rhythm is close to
+  the breath cycle and to residue, without the ranked hierarchy.
+
+**What it means for measuring the axiom:**
+- Use **pairwise comparison, not rubric scores**: "which reply is better?"
+- Look for **agreement across independent judges**, as in the planned blind human check.
+- Keep **no single number to maximise**.
+- The formal version is *comparative judgement* from education assessment: many pairwise decisions combined into a
+  ranking. It can serve both as an evaluation and as a reward signal in training.
+
+---
+
 ## Bostrom, *Superintelligence* (2014)
 
 ### Cosmic endowment: "tears of joy"
