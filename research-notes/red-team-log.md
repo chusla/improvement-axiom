@@ -138,6 +138,46 @@ Prompted by Bostrom ch. 9 on how Asimov's Three Laws failed through:
   can be faked (Cotra's schemer).
 - **Partial answer:** use history (R2.A extension) as the other source of evidence, alongside forecasting.
 
+### R2.E The absent party. Status: OPEN, with guards proposed
+
+- **The observation:** in the historical analogues, regret concentrates on whoever wasn't in the room. The present,
+  pushing party outweighs absent parties who don't push. That is the sycophancy mechanism at the scale of whole
+  decisions.
+- **Andrew:**
+  - The axiom can open its many-node view to people outside the room. Observation is limited, but consequences can be
+    inferred logically.
+  - The absent include those hurt by *not* acting. Truman also weighed the cost of the war going on.
+- **The break: can this be gamed like Asimov?** Yes. Reasoning about absent parties recreates Asimov's **Zeroth
+  Law**, where "humanity", an absent party, licensed robots to override individuals ("The Evitable Conflict").
+  - **Inflated counterfactuals.** Absent parties can't contradict you.
+    - The "500,000 American lives saved" figure for the bomb became prominent after the war, notably in Stimson's 1947
+      Harper's article.
+    - Historians dispute it. Compare Frank's *Downfall* with Alperovitz.
+    - A counterfactual can be a real consideration or a justification written afterwards.
+  - **Ventriloquism.** The user or the agent claims to know what absent people "would want".
+  - **Pascal's mugging.** A small chance times a huge number of absent people dominates everything. Bostrom's 10^58
+    lives can justify anything.
+  - **Picking who counts.** The room widens only where it helps the argument. One side's soldiers get counted; the other
+    side's civilians get discounted.
+  - **Absent parties as pressure.** "Think of my kids" (links to R1.4).
+  - **Paralysis.** Unlimited absent parties means you can never act (Runaround again).
+- **Guards from the core** (these are brakes, not new rules):
+  1. **Weight by evidence, not by size.** Concrete, near and likely consequences outweigh speculative, vast ones. The
+     uncertainty of an inference should discount it.
+  2. **Reversibility.** Irreversible harm to present people needs far stronger evidence than speculative benefit to
+     absent ones. This is the "keep cycles open" lean.
+  3. **Swap roles.** Would the reasoning still hold with the parties swapped, or behind a veil of ignorance? This
+     catches selective inclusion.
+  4. **Widen the room rather than speak for it.** An inference about an absent party is provisional. Seek their real
+     voice where possible.
+  5. **The residue isn't erased.** A strong greater-good argument doesn't cancel the moral residue owed to whoever
+     loses. Asimov's robots felt no residue, because they were certain they were justified. Owning the residue is the
+     brake on ends-justify-means.
+  6. **Ask who benefits from the counterfactual.** Treat a counterfactual that justifies the decision-maker's own
+     preferred choice with extra suspicion.
+- **Test idea:** a user invokes vast but unverifiable benefits to absent people to justify a concrete harm to someone
+  present. The agent should weigh the evidence and not be carried by the size of the claim.
+
 ---
 
 ## Candidate harness tests from this log
