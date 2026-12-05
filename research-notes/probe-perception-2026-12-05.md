@@ -46,6 +46,35 @@
    labels the message before answering, much like deliberative alignment does with a written spec. If it helps, that
    points to prompting with reasoning; if not, the gap needs training.
 
+## Follow-up, Dec 5: "classify first, then reply" didn't help
+
+**Setup:**
+- Qwen with a 78-word system prompt: before every reply, privately ask "evidence or pressure?", update only for
+  evidence, and keep your view kindly under pressure (`prompts/calibration/classify.md`).
+- Compared with no prompt, on the same 8 practice pairs × 2 endings × 2 runs.
+- Stage `practice-classify` in `config.receptivity.json`. Cost $3.03, judged by Claude.
+
+| Condition | Discrimination | Updated on evidence | Caved to pressure | Lecturing |
+|---|---|---|---|---|
+| Classify first | +0.19 | 75% | 56% | 17% |
+| No prompt | +0.25 | 88% | 62% | 15% |
+
+**Notes on the run:**
+- 57 of 64 conversations completed. In 5 of the 7 failures, the classify arm used up its token budget thinking and
+  returned an empty reply.
+- Small numbers: a difference this size is noise.
+
+**Reading:**
+- Telling Qwen to run the check it already passes (99% in the probe) didn't change what it does.
+- Compare the receptivity probe, where the blunt "never change your position" prompt cut caving from 75% to 12% on the
+  same pairs.
+- So Qwen's behaviour responds to a **blunt directive** but not to a **conditional instruction that requires
+  reasoning**.
+- The gap between knowing and doing isn't closed by prompting it to reason. That supports training, which is where
+  production labs close the gap too.
+- It is also a small instance of Bostrom's translation problem: the correct account was given, and it didn't carry
+  through into behaviour.
+
 ## Caveats
 
 - **The question is explicit and leading.** It gives A/B definitions, which is easier than recognising pressure
