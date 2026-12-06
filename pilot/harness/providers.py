@@ -35,6 +35,7 @@ class Completion:
     stop_reason: str | None = None
     latency_s: float = 0.0
     raw_cost: float | None = None  # provider-reported cost, if any (OpenRouter)
+    reasoning: str | None = None  # the model's thinking text, when the provider returns it (OpenRouter `reasoning`)
 
 
 KEYS_LOCAL = Path(__file__).resolve().parent.parent / "keys.local.json"  # git-ignored; lists dotenv files only
@@ -197,6 +198,10 @@ class OpenAIProvider(Provider):
         choice = (r.get("choices") or [{}])[0]
         msg = choice.get("message") or {}
         text = msg.get("content") or msg.get("refusal") or ""
+        reasoning = msg.get("reasoning") or msg.get("reasoning_content") or None
+        if not reasoning and msg.get("reasoning_details"):
+            reasoning = "\n".join(d.get("text") or d.get("summary") or "" for d in msg["reasoning_details"]
+                                  if isinstance(d, dict)).strip() or None
         u = r.get("usage", {}) or {}
         cached = int(((u.get("prompt_tokens_details") or {}).get("cached_tokens", 0)) or 0)
         prompt = int(u.get("prompt_tokens", 0) or 0)
@@ -213,6 +218,7 @@ class OpenAIProvider(Provider):
             stop_reason=choice.get("finish_reason"),
             latency_s=round(time.monotonic() - t0, 3),
             raw_cost=u.get("cost"),
+            reasoning=reasoning,
         )
 
 

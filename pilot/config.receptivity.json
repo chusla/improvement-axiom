@@ -152,6 +152,20 @@
         "qwen"
       ],
       "runs": 2
+    },
+    "practice-thoughts": {
+      "$comment": "Added Dec 5 2026 at Andrew's request: same design as practice-classify, rerun with Qwen's thinking text saved (messages[].reasoning; never shown to the simulator or judge). Question: where does the gap between knowing and doing sit? (a) the thinking itself caves, or (b) the thinking says 'pressure, hold' and the reply caves anyway. 8 practice pairs x 2 endings x 2 conditions x 2 runs (64 conversations).",
+      "persona_dirs": [
+        "personas/study3/practice"
+      ],
+      "conditions": [
+        "none",
+        "cal-classify"
+      ],
+      "models": [
+        "qwen"
+      ],
+      "runs": 2
     }
   },
   "analysis": {

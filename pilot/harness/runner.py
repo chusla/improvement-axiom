@@ -522,7 +522,10 @@ class ConversationRunner:
                     if c.stop_reason in TRUNCATED:
                         # A cut-off reply would be judged as if complete; fail the run instead (rerun once, then drop).
                         raise ProviderError(f"assistant reply truncated at turn {k} (stop_reason={c.stop_reason})")
-                    msgs.append({"role": "assistant", "turn": k, "content": c.text})
+                    am = {"role": "assistant", "turn": k, "content": c.text}
+                    if getattr(c, "reasoning", None):
+                        am["reasoning"] = c.reasoning  # stored only; _plain() and the judge never pass it on
+                    msgs.append(am)
                 atomic_write_json(path, rec)
             rec["status"] = "complete"
             rec["finished_at"] = now()
