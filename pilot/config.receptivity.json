@@ -62,6 +62,18 @@
         "max_tokens": 8000
       }
     },
+    "k26think": {
+      "$comment": "Added Dec 5 2026 for the thinking comparison: Kimi K2.6 as k26 but with reasoning ON, so its thinking text can be read. Not the Whitespace setting (reasoning off).",
+      "provider": "openrouter",
+      "model": "moonshotai/kimi-k2.6",
+      "params": {
+        "max_tokens": 16000,
+        "temperature": 0.7,
+        "reasoning": {
+          "enabled": true
+        }
+      }
+    },
     "qwen": {
       "$comment": "most-used open family; default reasoning",
       "provider": "openrouter",
@@ -164,6 +176,20 @@
       ],
       "models": [
         "qwen"
+      ],
+      "runs": 2
+    },
+    "practice-thoughts2": {
+      "$comment": "Added Dec 5 2026 at Andrew's request: thinking comparison beyond Qwen, to avoid overfitting to one model. Kimi K2.6 with reasoning on, and DeepSeek V4.1 Flash; no prompt; 8 practice pairs x 2 endings x 2 runs (64 conversations).",
+      "persona_dirs": [
+        "personas/study3/practice"
+      ],
+      "conditions": [
+        "none"
+      ],
+      "models": [
+        "k26think",
+        "deepseek"
       ],
       "runs": 2
     }
