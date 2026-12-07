@@ -33,6 +33,9 @@ the registered pilot (`pilot/`). Recorded Dec 2 2026.
   analogous past decisions, and how reliable that is as a proxy.
 - [`quality-as-target.md`](quality-as-target.md): Quality as a target that can be observed but not measured, which
   resists Goodhart's law; "formalise the observing, not the target"; a falsifiable single-judge vs panel test.
+- [`evidence-scaffold.md`](evidence-scaffold.md): a two-track evidence ladder. Track A closes the akrasia gap between
+  knowing and doing; track B is multi-nodal (seeing all affected parties). Both meet at "multi-nodal akrasia". Each
+  rung has a kill criterion.
 
 ## Evaluation references
 
