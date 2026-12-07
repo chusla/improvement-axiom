@@ -24,7 +24,7 @@ the registered pilot (`pilot/`). Recorded Dec 2 2026.
 
 - [`control-methods-inventory.md`](control-methods-inventory.md): Bostrom's ch. 9 control methods and how the axiom
   builds on them or differs.
-- [`reading-notes.md`](reading-notes.md): Andrew's notes from the BlueDot reading list (Pirsig, Bostrom).
+- [`reading-notes.md`](reading-notes.md): Andrew's notes from the BlueDot reading list (Pirsig, Bostrom, Narayanan & Kapoor), plus a queue of what to read next.
 - [`conscience-tax.md`](conscience-tax.md): a proposed term, the per-decision cost of acting with conscience, and
   whether it pays off.
 - [`probe-perception-2026-12-05.md`](probe-perception-2026-12-05.md): Qwen recognises pressure but caves anyway.

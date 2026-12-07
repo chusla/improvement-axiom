@@ -5,10 +5,6 @@ the EPUB+ Reader.
 
 ## Queued (not yet read)
 
-- Narayanan & Kapoor, "AI as Normal Technology" (Knight First Amendment Institute, 2025):
-  https://knightcolumbia.org/research/ai-as-normal-technology. *Claude's note on why it might matter:* it argues
-  against the superintelligence framing and for slow, institution-paced diffusion. That makes it a counterweight to
-  Bostrom and relevant to Kearns & Roth Q8, which asked whether the axiom depends on a fast takeoff.
 - Paul Christiano, the Hinton Lectures (Toronto, Nov 9–11, 2026; AI Safety Foundation). Night 1: "AI Alignment:
   What's Working and What's Not". Night 2: "Staying in Control of Self-Improving AI". Secondhand summary (80,000
   Hours, unverified against the talks): https://forum.effectivealtruism.org/posts/tBA64ygDjngN7GxGL.
@@ -16,6 +12,80 @@ the EPUB+ Reader.
   80k "flywheel" quote, where models train the next model.
 
 ---
+
+## Narayanan & Kapoor, "AI as Normal Technology" (Knight First Amendment Institute, Apr 2025)
+
+Source: https://knightcolumbia.org/research/ai-as-normal-technology. A PDF copy is in the Drive folder "AI Books".
+Page numbers are the PDF's (52 pages; main text pp. 1–40). Summarised by Claude from a full read; Andrew hasn't
+annotated it yet.
+
+### Their argument
+
+- **Thesis (p. 1):** AI is a "normal" technology. It is transformative and general-purpose, like electricity or the
+  internet, but it is not a new species. AI is a tool we can stay in control of without drastic policy or
+  technical breakthroughs. They offer this as a worldview, not a single proposition (pp. 2–3).
+- **Speed limits (pp. 3–11):** invention, innovation, adoption and diffusion each move at their own pace. Diffusion
+  is bounded by how fast people and institutions change; electrification took about 40 years. In safety-critical
+  areas the limits are strongest.
+- **Capability-reliability gap (p. 7):** this is what holds agents back. Self-driving cars took decades, while
+  AlphaZero took hours.
+- **Capability vs. power (pp. 12–14):** "intelligence" is ill-defined. What matters is power, the ability to change
+  one's environment. The superintelligence view gives up on stopping capability from becoming power and relies on
+  alignment. They argue the reverse: keep capable systems from gaining power.
+- **Superintelligence (pp. 12–15):** incoherent as usually conceived. They predict AI won't meaningfully beat trained
+  humans at forecasting, or at persuading people against their own interests.
+- **Control (pp. 16–18):** model alignment and human-in-the-loop are both narrow extremes. Between them sit auditing,
+  monitoring, circuit breakers, least privilege, reversible actions, LLM judges, escalation and hierarchical
+  oversight. A growing share of jobs will be AI control and task specification.
+- **Misuse (pp. 22–24):** refusal training is brittle, and the core problem is context. "whether a capability is
+  harmful depends on context--context that the model often lacks" (p. 23). The main defences belong downstream:
+  email filtering, OS protections, biosecurity screening. Model alignment still helps, as friction and for
+  commercial use.
+- **Misalignment (pp. 25–27):** paperclip-style failures would show up in earlier, lower-stakes deployments.
+  Deceptive alignment is "a mere engineering problem, albeit an important one" (p. 26), because defenders can see
+  inside the system.
+- **Systemic risks (p. 27):** bias, inequality, concentration of power, erosion of trust and surveillance matter more
+  than catastrophe on this view. They link this to Kasirzadeh's accumulative x-risk.
+- **Policy (pp. 28–39):** compromise and expected-value maths built on subjective probabilities both fail under
+  deep uncertainty. Reducing uncertainty, through evidence-gathering, is a first-rate goal. Resilience beats
+  nonproliferation, which they see as a mindset that centralises control and creates single points of failure.
+  Delegating safety decisions to models is listed as a nonproliferation-style move that reduces resilience
+  (pp. 36–37).
+- **Evaluation (pp. 8–12):**
+  - Benchmarks measure methods, not real-world utility.
+  - *Measurability inversion:* the more consequential and judgment-heavy a task, the harder it is to benchmark.
+  - Construct validity is the core problem. The only sure measure is uplift studies with professionals.
+  - Each solved benchmark is a "false summit".
+  - Decontextualised dangerous-capability evaluations, persuasion tests for example, lack ecological validity.
+- **Concessions:**
+  - The essay gives a median outcome, not probabilities.
+  - Recursive self-improvement is possible.
+  - Some deception has been observed.
+  - Arms races, deployers too large to fail, and agents escaping could break their optimism.
+  - Social media is a case where markets and regulators failed.
+  - Military AI is out of scope.
+
+### Links to the axiom (Claude's analysis, not Andrew's position)
+
+- **Their sharpest challenge:** they would put safety downstream and in institutions, not in the model's character.
+  The axiom bets that the model's internals matter. A rebuttal could start from their own context argument: they
+  say the model lacks context to judge intent. The axiom reads intention from residue over time, which is a
+  different kind of context, and it doesn't need the user's private data. Worth testing rather than asserting.
+- **They support "formalise the observing":** the measurability inversion and construct validity are Goodhart's law
+  from another angle. Uplift studies, where professionals use the system over time, look like the multi-nodal panel
+  idea in `quality-as-target.md`.
+- **Deception as engineering:** "defenders can see inside" is the same bet as the thought-log breadcrumbs and Track A
+  of `evidence-scaffold.md`. Qwen's self-check that falsely reported it held complicates the easy version of their
+  claim. Looking inside helps only if what the model reports about itself is true.
+- **Systemic and accumulative risk:** this is close to Andrew's Upper West Side point, where individual choices
+  compound. Their answer is institutional; the axiom's is the individual choice as the nexus of change.
+  Complementary, not opposed.
+- **Their control menu already lists LLM judges and escalation:** the axiom's judges and panels slot into their
+  framework as one control layer. That could be the palatable way to present it to this audience.
+- **Kearns & Roth Q8:** if they are right about slow diffusion, the axiom's case shouldn't rest on fast takeoff.
+  Andrew already said it doesn't.
+- **Presentation:** "normal technology" is itself a plain, grounded frame. It fits Andrew's day-one takeaway from the
+  AGI strategy course, that the axiom needs to meet people where they are.
 
 ## Pirsig, *Zen and the Art of Motorcycle Maintenance* (1974): how he tells high from low quality
 
