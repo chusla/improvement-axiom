@@ -65,6 +65,48 @@ annotated it yet.
   - Social media is a case where markets and regulators failed.
   - Military AI is out of scope.
 
+### Resilience (pp. 32–37), kept at Andrew's request
+
+- **Source:** Marchant & Stevens name four ways to govern emerging technology. Two act before harm (risk analysis,
+  precaution) and two after (liability, resilience). The authors agree with them that the before-harm approaches
+  suit AI poorly, because its risks are hard to know before deployment (pp. 32–33).
+- **Definition** (Marchant & Stevens, quoted p. 33): "the capacity of a system to deal with harm." It doesn't aim
+  for stability. It accepts change and keeps the system's core values, functions and identity through shocks:
+  a "soft landing".
+- **What it requires** (p. 33): make harm less severe when it happens, and less likely when shocks hit. It means
+  acting before harm so you are better placed when harm comes. It also helps with the pacing problem, where
+  governance can't keep up with the technology (p. 34).
+- **Four categories** (p. 34). The first three are "no regret": they help whatever AI turns out to be.
+  1. Societal resilience: protect democracy's foundations, such as the free press and fair labour markets.
+  2. Capacity: research funding, transparency, technical expertise in government, international cooperation and AI
+     literacy.
+  3. Helps regardless: early warning systems, adverse-event reporting, whistleblower and researcher protections.
+  4. Helps if AI is normal, but might make a superintelligence harder to control: competition, open models, AI for
+     defence, and polycentricity (many regulators rather than one).
+- **Resilience vs. nonproliferation as mindsets** (p. 36). Control can sit at five levels, from most to least
+  centralised: governments, model developers, application developers, deployers, end users. Nonproliferation puts
+  control as high as possible; resilience puts it as low as possible.
+- **Examples they file under nonproliferation** (pp. 36–37), two of which hit the axiom directly:
+  - AI systems making safety decisions on their own, trained to follow central policies.
+  - Giving AI more context and data so it can judge intent better. Their example: reading a user's search history to
+    tell whether a request is malicious.
+
+  They argue these raise autonomy and access, and so increase the risks they aim to prevent.
+
+**Claude's notes on the axiom and resilience (to check):**
+- **The direct challenge:** requirement 2 in `what-is-better-framing.md`, reading intent from past windows, is the
+  kind of move they call nonproliferation. The answer has to show it doesn't need private data or centralised
+  control. Andrew's "public history" idea is one route. Another: the axiom's main past window is the AI's *own*
+  track record, not the user's.
+- **Where they agree with Andrew:** putting control "at the lowest possible level" fits his view that the
+  individual choice is the nexus of change. Polycentricity, many regulators instead of one, is close to the
+  multi-nodal panel and distributed judges.
+- **Resilience as identity kept through change:** this is near Andrew's "long arc that wobbles but points in a
+  direction" and his preference for cultivation over strict recursion. Worth asking whether the axiom is a
+  resilience strategy at the level of the agent's character.
+- **A possible framing for this audience:** the axiom as a "no regret" measure that helps whether AI stays normal or
+  not. That claim would need defending.
+
 ### Links to the axiom (Claude's analysis, not Andrew's position)
 
 - **Their sharpest challenge:** they would put safety downstream and in institutions, not in the model's character.
