@@ -9,6 +9,11 @@ the EPUB+ Reader.
   https://knightcolumbia.org/research/ai-as-normal-technology. *Claude's note on why it might matter:* it argues
   against the superintelligence framing and for slow, institution-paced diffusion. That makes it a counterweight to
   Bostrom and relevant to Kearns & Roth Q8, which asked whether the axiom depends on a fast takeoff.
+- Paul Christiano, the Hinton Lectures (Toronto, Nov 9–11, 2026; AI Safety Foundation). Night 1: "AI Alignment:
+  What's Working and What's Not". Night 2: "Staying in Control of Self-Improving AI". Secondhand summary (80,000
+  Hours, unverified against the talks): https://forum.effectivealtruism.org/posts/tBA64ygDjngN7GxGL.
+  *Claude's note:* he developed RLHF, which the axiom's judge and fine-tune plans build on. Night 2 sits close to the
+  80k "flywheel" quote, where models train the next model.
 
 ---
 
