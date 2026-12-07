@@ -31,6 +31,8 @@ the registered pilot (`pilot/`). Recorded Dec 2 2026.
 - [`red-team-log.md`](red-team-log.md) is an iterative red-team of the axiom: its core and its prompt directives.
 - [`hindsight-and-moral-residue.md`](hindsight-and-moral-residue.md) covers learning from the moral residue of
   analogous past decisions, and how reliable that is as a proxy.
+- [`quality-as-target.md`](quality-as-target.md): Quality as a target that can be observed but not measured, which
+  resists Goodhart's law; "formalise the observing, not the target"; a falsifiable single-judge vs panel test.
 
 ## Evaluation references
 
