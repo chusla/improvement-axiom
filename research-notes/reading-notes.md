@@ -3,6 +3,13 @@
 Andrew's notes from the BlueDot reading list, with links to the axiom. Quotes are kept short; page numbers are from
 the EPUB+ Reader.
 
+## Queued (not yet read)
+
+- Narayanan & Kapoor, "AI as Normal Technology" (Knight First Amendment Institute, 2025):
+  https://knightcolumbia.org/research/ai-as-normal-technology. *Claude's note on why it might matter:* it argues
+  against the superintelligence framing and for slow, institution-paced diffusion. That makes it a counterweight to
+  Bostrom and relevant to Kearns & Roth Q8, which asked whether the axiom depends on a fast takeoff.
+
 ---
 
 ## Pirsig, *Zen and the Art of Motorcycle Maintenance* (1974): how he tells high from low quality
