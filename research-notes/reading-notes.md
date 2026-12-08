@@ -9,6 +9,16 @@ the EPUB+ Reader.
   an AI that is uncertain about the true objective and treats human feedback as evidence. *Claude's note:* this is
   the closest existing theory to the policy side of "what is better?" (see `what-is-better-framing.md`), and a
   reviewer will expect it to be cited.
+- "(Some) Natural Emergent Misalignment from Reward Hacking in Non-Production RL", Alignment Forum, Mar 2026:
+  https://www.alignmentforum.org/posts/2ANCyejqxfqK2obEj. It used Olmo 7B/32B and tracked hack rate and reasoning
+  faithfulness across RL steps. This is the closest precedent for the OLMo-first plan (`reward-side-design.md` §12).
+- CATCH, a controllable testbed for reward hacking in coding RL (Sep 2026): https://arxiv.org/pdf/2609.39533. It's
+  a possible ready-made source of planted-exploit environments.
+- Anthropic, "Training a Misaligned Reward Seeker" (2026): https://alignment.anthropic.com/2026/reward-seeker/.
+- Baker et al. (OpenAI, 2025), on monitoring reasoning models: penalising visible intent led to hidden hacking.
+  Verify before citing (`reward-side-design.md` §10).
+- Shao et al. (2025), *Spurious Rewards*: Qwen improves under random rewards. Check which comparison families they
+  used (OLMo?).
 
 ---
 
