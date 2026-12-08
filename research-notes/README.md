@@ -27,6 +27,9 @@ the registered pilot (`pilot/`). Recorded Dec 2 2026.
 - [`reading-notes.md`](reading-notes.md): Andrew's notes from the BlueDot reading list (Pirsig, Bostrom, Narayanan & Kapoor), plus a queue of what to read next.
 - [`what-is-better-framing.md`](what-is-better-framing.md): a plain-language frame for a whitepaper: "What is better?",
   five requirements (today vs. proposed), and the conscience tax as a municipal tax.
+- [`reward-side-design.md`](reward-side-design.md): training what counts as "better". Covers a vector
+  (node × time-window) reward model vs a scalar one, a best-of-N stress test ("who pays first?"), costs, human
+  labelling with raters Andrew trains, and a 3-month plan.
 - [`conscience-tax.md`](conscience-tax.md): a proposed term, the per-decision cost of acting with conscience, and
   whether it pays off.
 - [`probe-perception-2026-12-05.md`](probe-perception-2026-12-05.md): Qwen recognises pressure but caves anyway.
