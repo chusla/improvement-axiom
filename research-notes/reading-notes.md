@@ -22,6 +22,10 @@ the EPUB+ Reader.
 - Dan Shipper, "After Automation" (Every, 2026): https://every.to/chain-of-thought/after-automation. An essay of about
   8,000 words. Per Every's summaries, it argues automation creates more human work and raises the bar for its
   quality. Not yet verified against the essay itself.
+- Benjamin Todd, "'Unverifiable' tasks won't stop AI progress" (subtitle: "AI isn't only getting better at maths
+  and coding"), Dec 7 2026: https://benjamintodd.org/p/verifiable-tasks. Argues verifiability is a matter of degree
+  and that gains on verifiable tasks generalise to less verifiable ones. *Claude's note:* relevant to us because
+  quality and intent are hard-to-verify targets.
 
 ---
 
