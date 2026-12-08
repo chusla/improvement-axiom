@@ -5,7 +5,10 @@ the EPUB+ Reader.
 
 ## Queued (not yet read)
 
-- (none)
+- Stuart Russell, *Human Compatible* (2019). The EPUB is in Andrew's Downloads. Read for assistance games (CIRL):
+  an AI that is uncertain about the true objective and treats human feedback as evidence. *Claude's note:* this is
+  the closest existing theory to the policy side of "what is better?" (see `what-is-better-framing.md`), and a
+  reviewer will expect it to be cited.
 
 ---
 

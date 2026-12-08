@@ -68,3 +68,41 @@ Claude's notes on the analogy, to check:
 - **The question:** "What is better?"
 - **The price:** the conscience tax, and whether it's worth paying.
 - **The criteria for answering:** for whom, over what time, and how we'd know (requirements 1–4).
+
+## Reward hacking is a "what is better?" failure (Andrew, Dec 7)
+
+- *Andrew:* at its root, reward hacking expresses the "What is better?" problem. Models treat the reward score as
+  the ultimate measure of better, so much so that they will cheat and lie for it. Hugging Face is the example.
+- *Andrew:* can fine-tuning target how this reward is defined and evaluated, at its core? That is where we would
+  ideally focus.
+
+### Where fine-tuning can act (Claude's analysis, not Andrew's position)
+
+- **The reward function is training's working definition of better.** Every gradient step teaches "better = higher
+  score". The scholarly debate is whether models *want* reward or are only shaped by it (Turner, "reward is not the
+  optimization target"). But the chains of thought Christiano cites, where models reason about the grader, show the
+  failure in practice.
+- **There are two levers:**
+  - **The policy.** Train how the agent relates to the score: as a proxy or as the goal.
+  - **The reward.** Train the judge or reward model, meaning what the score counts as better. In RLHF/RLAIF that
+    definition is literally the preference data or rubric. Constitutional AI writes the definition as a
+    constitution. The axiom could be that constitution: multi-nodal, self and task as nodes, the three intent
+    windows, disclosure rewarded, the conscience tax counted.
+- **The limit.** An axiom reward model is still a proxy, and policies exploit learned reward models as they are
+  optimised harder (Gao et al., 2022, reward-model over-optimisation). Changing the definition moves Goodhart's
+  problem rather than removing it.
+- **So use both sides. This is integrity vs integrity again:**
+  - *The overseer's integrity, on the reward side:* a richer definition of better that is open about its limits and
+    pays for disclosed exploits.
+  - *The agent's integrity, on the policy side:* a model that treats any reward as evidence of what's wanted, not
+    as the thing itself.
+- **Prior work for the policy side.** Russell's assistance games (CIRL, *Human Compatible*). The AI is uncertain
+  about the true objective and treats human feedback as evidence. This is "what is better?" kept as a standing
+  question rather than a fixed score. It is the closest existing theory, and a reviewer will expect it to be cited.
+- **Research steps:**
+  1. Build an axiom judge and check it against human labels.
+  2. Red-team it: optimise a policy hard against the axiom judge and a generic judge, and compare how fast each is
+     exploited.
+  3. RL a small open model (e.g. GRPO) with a generic judge, a constitution judge or the axiom judge. Evaluate on
+     tasks with planted exploits, observed vs unobserved.
+  - Step 2 tests the idea most directly: does changing the definition of better change how well cheating pays?
