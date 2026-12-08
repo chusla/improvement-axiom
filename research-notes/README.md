@@ -30,6 +30,9 @@ the registered pilot (`pilot/`). Recorded Dec 2 2026.
 - [`reward-side-design.md`](reward-side-design.md): training what counts as "better". Covers a vector
   (node × time-window) reward model vs a scalar one, a best-of-N stress test ("who pays first?"), costs, human
   labelling with raters Andrew trains, and a 3-month plan.
+- [`narrative-corpus-design.md`](narrative-corpus-design.md): asking raters without naming the value; training
+  levers; feedback volumes and learning curves; amplification risks; a branching counterfactual narrative corpus
+  (variables, "nothing is something", building narratives without bias, a narrative schema).
 - [`conscience-tax.md`](conscience-tax.md): a proposed term, the per-decision cost of acting with conscience, and
   whether it pays off.
 - [`probe-perception-2026-12-05.md`](probe-perception-2026-12-05.md): Qwen recognises pressure but caves anyway.
