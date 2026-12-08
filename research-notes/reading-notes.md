@@ -3,6 +3,15 @@
 Andrew's notes from the BlueDot reading list, with links to the axiom. Quotes are kept short; page numbers are from
 the EPUB+ Reader.
 
+## Reading log (Andrew)
+
+- **After Day 1:** read and watched Narayanan & Kapoor's *AI as Normal Technology* and Christiano's Hinton Lectures.
+  They gave interesting counterpoints to each other.
+- **Dec 8 2026:** now reading Shipper (*After Automation*) and Todd (*"Unverifiable" tasks won't stop AI progress*).
+  Again, two sides of the spectrum.
+- **Andrew, on Shipper's "framer vs framed":** an interesting way to touch on what he would call **dynamic quality**,
+  or even consciousness, without getting into all the baggage associated with it.
+
 ## Queued (not yet read)
 
 - Stuart Russell, *Human Compatible* (2019). The EPUB is in Andrew's Downloads. Read for assistance games (CIRL):
