@@ -35,6 +35,9 @@ the EPUB+ Reader.
   and coding"), Dec 7 2026: https://benjamintodd.org/p/verifiable-tasks. Argues verifiability is a matter of degree
   and that gains on verifiable tasks generalise to less verifiable ones. *Claude's note:* relevant to us because
   quality and intent are hard-to-verify targets.
+- 80,000 Hours, problem profile "Extreme power concentration" (via BlueDot):
+  https://80000hours.org/problem-profiles/extreme-power-concentration/. *Claude's note:* it's the macro version of
+  the absent-third-parties node, where costs land on people with no seat at the table.
 - John Vervaeke, relevance realization (Andrew's pointers: consciousness; combinatorial explosion). Start with:
   - Vervaeke, Lillicrap & Richards (2012), "Relevance Realization and the Emerging Framework in Cognitive Science",
     *Journal of Logic and Computation* 22(1). This is the core statement. Any agent faces a combinatorial explosion of
