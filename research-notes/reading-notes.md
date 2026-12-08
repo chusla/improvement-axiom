@@ -19,6 +19,9 @@ the EPUB+ Reader.
   Verify before citing (`reward-side-design.md` §10).
 - Shao et al. (2025), *Spurious Rewards*: Qwen improves under random rewards. Check which comparison families they
   used (OLMo?).
+- Dan Shipper, "After Automation" (Every, 2026): https://every.to/chain-of-thought/after-automation. An essay of about
+  8,000 words. Per Every's summaries, it argues automation creates more human work and raises the bar for its
+  quality. Not yet verified against the essay itself.
 
 ---
 
