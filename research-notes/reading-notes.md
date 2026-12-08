@@ -26,6 +26,20 @@ the EPUB+ Reader.
   and coding"), Dec 7 2026: https://benjamintodd.org/p/verifiable-tasks. Argues verifiability is a matter of degree
   and that gains on verifiable tasks generalise to less verifiable ones. *Claude's note:* relevant to us because
   quality and intent are hard-to-verify targets.
+- John Vervaeke, relevance realization (Andrew's pointers: consciousness; combinatorial explosion). Start with:
+  - Vervaeke, Lillicrap & Richards (2012), "Relevance Realization and the Emerging Framework in Cognitive Science",
+    *Journal of Logic and Computation* 22(1). This is the core statement. Any agent faces a combinatorial explosion of
+    possible things to attend to and do. Relevance realization is how it cuts that down to what matters, without a
+    fixed rule for doing so.
+  - Jaeger, Riedl, Djedovic, Vervaeke & Walsh (2024), "Naturalizing relevance realization: why agency and cognition
+    are fundamentally not computational", *Frontiers in Psychology*. Verify the citation before using it.
+  - *Awakening from the Meaning Crisis*, a 50-episode lecture series (2019). The relevance-realization episodes are
+    roughly the 26–32 range.
+  - *Claude's note on why it might matter:*
+    - "What is better?" is a relevance question: which of countless considerations matter here.
+    - Multi-nodal quality hits the same explosion of nodes × times × options. Our narrative variables hit it too.
+    - The 2024 paper's claim that relevance realization is not computational is a direct challenge to training it into
+      a model. Engage with it rather than ignore it.
 
 ---
 
