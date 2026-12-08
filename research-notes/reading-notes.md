@@ -82,6 +82,35 @@ points are marked as his.
   this was not a reward-hacking test, and it doesn't show that prompting can't work. It suggests the axiom doesn't
   carry through long instructions.
 
+### His "new paradigm" bets: ARC, LawZero, Resolution (Claude's analysis, Dec 7)
+
+He says all three are probably not going to work in time. That verdict applies to the axiom too, which is also a
+new-paradigm bet. Saying so openly reads as credible.
+
+- **ARC (Alignment Research Center, Christiano's own).**
+  - *What it does:* theoretical work on formal "explanations" of why a model behaves as it does.
+  - *Lineage:* eliciting latent knowledge (ELK), which asks how to get a model to report what it knows (e.g. that a
+    sensor was tampered with), and mechanistic anomaly detection, which flags when a model does well "for an unusual
+    reason".
+  - *Link:* ELK is close to a formal version of the axiom's disclosure. ARC extracts knowledge from outside, while
+    the axiom bets that an agent with integrity offers it. ARC-style tools could check whether disclosure is genuine.
+- **LawZero (Yoshua Bengio, Montreal).**
+  - *What it does:* "Scientist AI", which is non-agentic. It models the world and estimates probabilities without
+    pursuing goals, and could serve as a guardrail that predicts whether an agent's action causes harm.
+  - *Link:* the opposite bet. It avoids "what is better?" by giving the AI no "better" to pursue. It could fit with
+    the axiom as the overseer or judge on the reward side.
+- **Resolution (formerly Sequent).**
+  - *What it is:* a nonprofit for aligning superintelligence. Founders include Geoffrey Irving (UK AISI Chief
+    Scientist; AI safety via debate) and Daniel Murfet (Timaeus; singular learning theory). It runs a portfolio of
+    theory and empirical bets and invests heavily in research automation.
+  - *Funding and size:* $160M from Coefficient Giving, aiming for 40–80 staff in two years.
+  - *Link:* debate is a reward-side tool (an overseer that is harder to fool). Singular learning theory studies what
+    training actually teaches, and could show whether axiom fine-tuning changes internals or only outputs.
+- **Sources:**
+  - Resolution: https://www.alignmentforum.org/posts/AP7YDke5jjY4v3X9Z
+  - Resolution's grant: https://www.lesswrong.com/posts/HDKQNqiR2gtfMiWsn
+  - LawZero jobs: https://builtin.com/company/lawzero/jobs
+
 ---
 
 ## Narayanan & Kapoor, "AI as Normal Technology" (Knight First Amendment Institute, Apr 2025)
