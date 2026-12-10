@@ -10,7 +10,7 @@ agent itself, in time, speed or advantage forgone:
 - deliberating before acting;
 - rest phases in the breath cycle;
 - checking residue;
-- weighing absent parties;
+- reading the relational dynamics, including those with absent parties;
 - declining a sponsor whose aims fail the agent's judgement.
 
 A ruthless maximiser pays none of it.
@@ -55,3 +55,8 @@ Ways it might not:
 - Repeated bargaining games in which agents with different conscience settings compete over many rounds.
 
 See `red-team-log.md` R3.E–F.
+
+## A proportional tax (Dec 8 2026)
+
+Andrew agreed the tax should be proportional, and noted that asking is one of the available actions. See
+`narrative-corpus-design.md` §14 for the testable form and the asking branches.

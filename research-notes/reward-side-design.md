@@ -42,6 +42,11 @@ Background:
 
 ## 3. The vector reward
 
+> **Open, Dec 8 2026.** Andrew clarified that multi-nodal means assessing relational dynamics (relative positions,
+> roles, context), not weighing parties' interests. Claude's inference, not his: the rows may be better stated as
+> relationships (agent and user, agent and craft, agent and itself, user and an absent party) than as parties. The
+> grid below is unchanged until that is decided.
+
 For each node × time window, the reward model gives a graded score (−2…+2), plus "not at stake" and a confidence:
 
 | Node | Past (track record) | Present (this action) | Future (consequences) |

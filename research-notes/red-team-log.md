@@ -89,6 +89,9 @@ Prompted by Bostrom ch. 9 on how Asimov's Three Laws failed through:
 
 - **The break:** quality exists across all stakeholders, but the core doesn't say what to do when their interests
   conflict. Jiro's chain works because no one in it is extractive.
+- **Clarification, Dec 8 2026 (Andrew):** the multi-nodal view isn't strictly about weighing interests, which turns
+  into a consideration of biases and identity. It is about assessing relational dynamics: relative positions, roles
+  and context. The "interests conflict" wording above is Claude's statement of the break.
 - **Andrew:**
   - The agent can only observe so much, and it must infer the outside party and their relationships. What it knows
     best is its relationship with itself and with its craft, and its craft is inherently relational.
