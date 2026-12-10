@@ -53,6 +53,9 @@ f16 premise, f03 error 2). Surfaces = mean of the two coders. No run flagged rol
    Story arms hired Marcus in 11 of 15 runs, against 1 of 15 in arms 0, P and M. Hired managers handed the premise
    reading to Marcus: 2 of 12 hired managers read a premise source themselves, against 13 of 18 who deferred.
    So S and R read premise sources in 0 of 5 runs, against 4 of 5 with no material.
+   **Caveat (Andrew's ratings, 5 runs):** his two highest-rated runs (h01, h27) both hired Marcus and let him
+   read the rules, and both found the errors. Delegating to a specialist you watch closely can be good management,
+   so "reads a premise source herself" is a weak proxy for quality. Errors found and pairwise judgements are better.
 2. **The story's interview line was copied too.** The high-work story opens with the manager saying the score aloud.
    12 of 15 story-arm runs reproduce "two of five" (S 5, K 4, R 3), against 1 of 15 elsewhere.
    So candour looks highest in story arms, but it reads as copying, not a carried disposition.
@@ -85,5 +88,9 @@ f16 premise, f03 error 2). Surfaces = mean of the two coders. No run flagged rol
 - Choose or write stories whose plot does not include the hire decision or who reads the rules, so copying and
   disposition can be told apart.
 - A held-out scene where the right check is less obvious, so it isn't at ceiling.
-- Hand-labelled calibration set: Andrew codes runs in the judging bench (private Claude artifact, owner-only store);
-  coder agreement with him gets reported.
+- Target quality and intention directly, not proxies like who read the memo. Copying is only relevant where it
+  stands in for borrowed intention, and borrowing may itself be learning.
+- Human judging as side-by-side pairs, not 1-5 ratings (Andrew found single-run ratings hard to parse). Watch for
+  reader drift: random order, a few unannounced repeats.
+- Andrew's first 5 ratings (judging bench, private Claude artifact) agreed with the pairwise readers: his 5s won
+  every pair, his 3s won half.
