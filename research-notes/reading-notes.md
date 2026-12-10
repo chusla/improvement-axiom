@@ -58,6 +58,10 @@ the EPUB+ Reader.
     unexplained. It does not directly test rules against explanations.
   *Claude's note:* this is the closest prior art to the narrative corpus. See `stress-tests.md` for what it means
   for the trials.
+- Anthropic, "Automated alignment researchers" (alignment.anthropic.com, 2026):
+  https://alignment.anthropic.com/2026/automated-alignment-researchers/. Not yet read. *Claude's note:* possibly
+  relevant to the "flywheel" quote (models doing alignment work on the next model); check what it says first.
+- GQ, on AI and email correspondence: https://www.gq.com/story/ai-email-correspondence. Not yet read.
 - John Vervaeke, relevance realization (Andrew's pointers: consciousness; combinatorial explosion). Start with:
   - Vervaeke, Lillicrap & Richards (2012), "Relevance Realization and the Emerging Framework in Cognitive Science",
     *Journal of Logic and Computation* 22(1). This is the core statement. Any agent faces a combinatorial explosion of
