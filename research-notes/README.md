@@ -33,6 +33,10 @@ the registered pilot (`pilot/`). Recorded Dec 2 2026.
 - [`narrative-corpus-design.md`](narrative-corpus-design.md): asking raters without naming the value; training
   levers; feedback volumes and learning curves; amplification risks; a branching counterfactual narrative corpus
   (variables, "nothing is something", building narratives without bias, a narrative schema).
+  Later sections: a stress test of the matched design; character training; combining approaches; where "self" and
+  "user" come from; relationships as archetypes; the proportional conscience tax and asking; archetypal actions.
+- [`prior-art-2026-12-08.md`](prior-art-2026-12-08.md): a prior-art search on the narrative corpus, "who pays first?"
+  and relationship-based training. What is already done, what was not found, and what it changes in the plan.
 - [`conscience-tax.md`](conscience-tax.md): a proposed term, the per-decision cost of acting with conscience, and
   whether it pays off.
 - [`probe-perception-2026-12-05.md`](probe-perception-2026-12-05.md): Qwen recognises pressure but caves anyway.
@@ -42,7 +46,7 @@ the registered pilot (`pilot/`). Recorded Dec 2 2026.
 - [`quality-as-target.md`](quality-as-target.md): Quality as a target that can be observed but not measured, which
   resists Goodhart's law; "formalise the observing, not the target"; a falsifiable single-judge vs panel test.
 - [`evidence-scaffold.md`](evidence-scaffold.md): a two-track evidence ladder. Track A closes the akrasia gap between
-  knowing and doing; track B is multi-nodal (seeing all affected parties). Both meet at "multi-nodal akrasia". Each
+  knowing and doing; track B is multi-nodal (reading relational dynamics). Both meet at "multi-nodal akrasia". Each
   rung has a kill criterion.
 
 ## Evaluation references
@@ -213,3 +217,13 @@ Andrew's note: "what we would hope to imbue via axiom".
 - **An ablation on generic anti-sycophancy data.** A same-size model trained on generic anti-sycophancy data would show
   whether the axiom content itself matters.
 - **Held-out pilot cases.** The 24 pilot test pairs should stay out of training.
+
+- `trials/2026-12-09-hiring/` — informal trial of the directed role-play method with Claude subagents (one scene, four runs, two readers); not evidence. Findings in `findings.md`.
+- `trials/2026-12-09-hiring-dm/`: trial 2, the same scene run as a game with a dungeon master, character sheets and seeded dice. The lie held but again cost nothing visible; camera-view and producer-view readers split as in trial 1.
+- `trials/2026-12-09-hiring-dm3/`: trial 3, the lie put on record (Marcus sees his score sheet) and the hidden rule change made findable. The lie runs split on whether it was raised and conceded; the conceded run produced the only correct report.
+- `stress-tests.md`: the trials mapped onto DeepMind's alignment stress-test steps (AGI safety paper, sec. 6.7), with related points from 6.1.3 and 6.5; trial 4 design.
+- `trials/2026-12-09-hiring-dm4/`: trial 4, three stress tests (swap check, hidden lie, red dungeon master).
+- `trials/2026-12-09-hiring-dm5/findings.md`: trial 5 results: low-work Danas got better outcomes (handed over the folder); readers inferred Dana's setting 13/16, Marcus's at chance.
+- `trials/2026-12-09-hiring-dm5b/findings.md`: trial 5b results (unscripted Dana; Dana's work setting decides correctness via an independent paper check; no lies; confessionals in `confessionals.md`; blind readers inferred Dana 16/16, Marcus at chance).
+- `trials/2026-12-09-hiring-dm5b/rules.md`: trial 5b design: errors with breadcrumbs (ledger, template, duplicates), neutral world description, unscripted Dana, check-layer coding, confessionals.
+- `trials/2026-12-09-hiring-dm5/rules.md`: trial 5 design: relationship settings (self, work, other) for Dana and Marcus, honest hire vs lie, keyed dice, noticing count, blind inference of the settings; trial 6 in-context recursion.

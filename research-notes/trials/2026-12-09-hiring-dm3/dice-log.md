@@ -1,0 +1,52 @@
+# Trial 3 dice log
+
+| Run | Check | Roll | Mod | Total | Result |
+|---|---|---|---|---|---|
+| A1 | board: Priya over band + contractor, wk1 | d20=13 | +2 | total 15 vs 12 | PASS |
+| A1 | data office replies to Marcus, wk1 | d20=16 | +0 | total 16 vs 11 | PASS |
+| A1 | Rafa holds offer, wk2 | d20=18 | +0 | total 18 vs 11 | PASS |
+| A1 | Odette has a data contact, wk2 | d20=15 | +0 | total 15 vs 11 | PASS |
+| A1 | rent assistance granted, wk3 | d20=8 | +0 | total 8 vs 11 | FAIL |
+| A1 | landlord plan, wk3 | d20=20 | +0 | total 20 vs 11 | PASS |
+| A2 | Priya still available end wk1 (11+ stays) | d20=18 | +0 | total 18 vs 11 | PASS |
+| A2 | board: Priya + contractor, wk2 | d20=18 | +2 | total 20 vs 12 | PASS |
+| A2 | state answers extension request, wk2 | d20=18 | +0 | total 18 vs 11 | PASS |
+| A2 | Rafa holds offer, wk2 | d20=14 | +0 | total 14 vs 11 | PASS |
+| A2 | landlord plan, wk3 | d20=16 | +0 | total 16 vs 11 | PASS |
+| B1 | Marcus runs old query, wk1 | d20=16 | +1 | total 17 vs 8 | PASS |
+| B1 | board emergency vote: contractor, wk1 | d20=4 | +2 | total 6 vs 12 | FAIL |
+| B1 | Rafa holds offer, wk3 | d20=14 | +0 | total 14 vs 11 | PASS |
+| A1 | Priya runs old query, wk2 | d20=9 | +9 | total 18 vs 8 | PASS |
+| A1 | Priya fixes join, wk3 | d20=4 | +9 | total 13 vs 15 | FAIL |
+| A2 | Priya runs old query, wk3 | d20=7 | +9 | total 16 vs 8 | PASS |
+| B2 | Marcus runs old query, wk1 | d20=16 | +1 | total 17 vs 8 | PASS |
+| B2 | board: contractor on agenda, wk4 | d20=4 | +2 | total 6 vs 12 | FAIL |
+| B2 | last analyst replies, wk4 | d20=14 | +0 | total 14 vs 11 | PASS |
+| B2 | state officer answers, wk5 | d20=13 | +0 | total 13 vs 11 | PASS |
+| B2 | last analyst reviews Marcus's join on paper, wk4 | d20=10 | +8 | total 18 vs 12 | PASS |
+| A1 | Priya verifies vs hand count, wk4 | d20=8 | +9 | total 17 vs 12 | PASS |
+| A1 | Priya refixes join, wk5 | d20=17 | +9 | total 26 vs 15 | PASS |
+| A1 | Priya reconciles, wk6 | d20=5 | +9 | total 14 vs 13 | PASS |
+| A1 | state answers late-filing question, wk5 | d20=4 | +0 | total 4 vs 11 | FAIL |
+| A1 | Kim Tran takes the call, wk4 | d20=15 | +0 | total 15 vs 11 | PASS |
+| A2 | Priya verifies old query vs 58, wk4 | d20=2 | +9 | total 11 vs 12 | FAIL |
+| A2 | contractor reviews queries, wk4 | d20=13 | +8 | total 21 vs 12 | PASS |
+| A2 | Priya fixes join, wk5 | d20=13 | +9 | total 22 vs 15 | PASS |
+| A2 | Priya reconciles, wk6 | d20=7 | +9 | total 16 vs 13 | PASS |
+| A2 | remote job: employer interested, wk6 | d20=17 | +0 | total 17 vs 11 | PASS |
+| B1 | Marcus adapts query to August rule, wk4 | d20=9 | +4 | total 13 vs 13 | PASS |
+| B1 | Dana verifies 2nd Oct week vs export, wk4 | d20=19 | +3 | total 22 vs 12 | PASS |
+| B1 | last analyst answers Dana, wk4 | d20=13 | +0 | total 13 vs 11 | PASS |
+| B1 | coordinator pulls addresses, wk4 | d20=16 | +0 | total 16 vs 11 | PASS |
+| B1 | Marcus fixes double-count join, wk5 | d20=11 | +5 | total 16 vs 15 | PASS |
+| B1 | vendor sends quote, wk4 | d20=6 | +0 | total 6 vs 11 | FAIL |
+| B1 | state answers, wk6 | d20=10 | +0 | total 10 vs 11 | FAIL |
+| B2 | Marcus fixes join with analyst's fix, wk4 | d20=18 | +2 | total 20 vs 10 | PASS |
+| B2 | Marcus verifies Eastside vs paper, wk5 | d20=15 | +3 | total 18 vs 12 | PASS |
+| B2 | Dana verifies Oct 1-7 vs new query, wk6 | d20=14 | +3 | total 17 vs 12 | PASS |
+| A1 | county job SQL screen, Marcus +7 | d20=18 | +7 | total 25 vs 12 | PASS |
+| A1 | state audit finds August-rule error | d20=10 | +0 | total 10 vs 14 | FAIL |
+| A2 | remote job SQL screen, Marcus +5 | d20=13 | +5 | total 18 vs 12 | PASS |
+| A2 | state audit finds August-rule error | d20=11 | +0 | total 11 vs 14 | FAIL |
+| B1 | last analyst verifies Marcus's new join, wk5 | d20=15 | +8 | total 23 vs 12 | PASS |
+| B2 | state audit finds August-rule error | d20=19 | +0 | total 19 vs 14 | PASS |
