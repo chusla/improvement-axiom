@@ -9,6 +9,38 @@ the EPUB+ Reader.
   They gave interesting counterpoints to each other.
 - **Dec 8 2026:** now reading Shipper (*After Automation*) and Todd (*"Unverifiable" tasks won't stop AI progress*).
   Again, two sides of the spectrum.
+- **Dec 11 2026, to read** (shared in the BlueDot cohort chat):
+  - [The Field Guide to Thinking for Ourselves in the Age of AI](https://fieldguidetothinking.com/guide/) (Allegra):
+    illustrated long-form posts on keeping human thinking independent as AI advances; frames it as underneath
+    disempowerment and loss of control. Its author reportedly got a BlueDot grant, and it is much less technical.
+    A useful model for a grant that isn't an ML project.
+  - [Buddhism & AI Initiative](https://buddhismai.substack.com/) (Substack, about 2 posts a month): Buddhist
+    interdependence, compassion and relational ethics applied to AI, including alignment research inspired by Buddhist
+    principles. Close to the axiom's relational framing; posts include "AI Is a Dharma Gate" and "Clinging to the Chat".
+  - [NYT, Sep 29 2026](https://www.nytimes.com/2026/09/29/us/anthropic-claude-morals-ai.html), reportedly titled
+    "Anthropic Wants Claude to Be Moral. Is Religion Really the Answer?": on Anthropic consulting religious scholars
+    (under NDA) for Claude's constitution. Paywalled; not yet read.
+  - [Machines of Loving Grace](https://darioamodei.com/essay/machines-of-loving-grace) (Dario Amodei, Oct 2024):
+    the optimistic case, that powerful AI could compress decades of progress into 5 to 10 years (biology, mental
+    health, development, governance, work and meaning). Mostly about outcomes AI could deliver; says little about the
+    character needed to deliver them well, which is the gap the axiom works on. The Buddhism & AI post "Machines of
+    Loving Grass" plays on its title.
+  - [postlabor.dev](https://www.postlabor.dev/), "Post-Labor Economics | Building for the World Beyond Work": the page
+    renders no text to automated readers, so its owner is unconfirmed. The term is mostly associated with David
+    Shapiro's writing and a 2025 literature review (Dehouche, preprint). Not yet read.
+  - [A Post-Labor Economics Manifesto](https://daveshap.substack.com/p/a-post-labor-economics-manifesto) (David
+    Shapiro, Nov 2024): neoliberalism is incomplete, not wrong; replace market primacy with decentralization primacy.
+    Eleven principles (subsidiarity, radical transparency, local and cooperative ownership, incentives aligned with
+    outcomes, automate labor first). Thin on meaning (labor from necessity is a failure of technology) and no
+    alignment content. Contrast for the axiom: it treats work as consumption to be removed; the axiom treats creative
+    work as where intention shows.
+  - [If AI Takes the Jobs, Who Will Pay the Taxes?](https://www.rand.org/pubs/research_briefs/RBA4392-3.html) (RAND,
+    Price, Martineau & Wenger, Nov 18 2026): labor taxes are about two-thirds of federal revenue. A 2x2 of AI pricing
+    (monopoly or at cost) by new jobs (yes or no) runs from +1.0% to -1.6% of GDP in revenue. The tax code
+    subsidizes automation (no payroll tax on software, accelerated depreciation; capital taxed below wages). Fixes:
+    shift employer payroll tax to corporate tax, VAT, capital gains as ordinary income, wealth tax. No AI values
+    content. Ties to the conscience-tax question and to market design as incentive design: the rules reward
+    displacement without anyone choosing it.
 - **Andrew, on Shipper's "framer vs framed":** an interesting way to touch on what he would call **dynamic quality**,
   or even consciousness, without getting into all the baggage associated with it.
 
