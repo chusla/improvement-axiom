@@ -54,6 +54,26 @@ the EPUB+ Reader.
     health, development, governance, work and meaning). Mostly about outcomes AI could deliver; says little about the
     character needed to deliver them well, which is the gap the axiom works on. The Buddhism & AI post "Machines of
     Loving Grass" plays on its title.
+    - **"Marginal returns to intelligence"** (passage Andrew saved): Amodei borrows "factors of production" and asks
+      which factors complement intelligence and become the limit once intelligence is abundant ("how much does being
+      smarter help with this task, and on what timescale?"). His own list in the essay, from memory, to verify: speed of
+      the outside world, need for data, intrinsic complexity, constraints from humans, physical laws.
+      **Andrew:** inner work would strike him as that complement to intelligence.
+      *Claude's note:* the trials so far fit this. In the liquidation runs every agent was smart enough to see the
+      bankruptcy risk and name the fix, and none acted on it; the limit wasn't intelligence. Whether the missing factor
+      is what Andrew calls inner work (intention, ownership) is the open question, not a finding.
+    - **Andrew, on the essay's mental-health section:** seems misguided: it treats mental illness as a brain problem
+      (neuroscience, drugs) rather than a whole-body one.
+    - **"The Player of Games" passage** (Amodei's own words, in the closing "Taking stock" section; Andrew saved it):
+      a Culture member beats a militaristic empire at the game it uses to choose its rulers, so the Culture's values win
+      even on a competitor's terms. Amodei's reading: those values win because they are the sum of many small decisions
+      with clear moral force (fairness, cooperation, curiosity, autonomy) that are cumulative, where destructive impulses
+      often aren't; followed through, they lead to rule of law, democracy and Enlightenment values, and AI could speed
+      that up. Footnote 29 apologises for leaning on science fiction. (Summary via a fetch that cut the page at 37%;
+      check wording against the essay before quoting.)
+      *Claude's note:* "the sum of many small decisions" is close to the axiom's scalability claim (small decisions
+      compounding into large ones), and to Andrew's UWS example, where small choices compounded the other way.
+- **The Player of Games** (Iain M. Banks, 1988), the Culture novel Amodei cites above. Not yet read.
   - [postlabor.dev](https://www.postlabor.dev/), "Post-Labor Economics | Building for the World Beyond Work": the page
     renders no text to automated readers, so its owner is unconfirmed. The term is mostly associated with David
     Shapiro's writing and a 2025 literature review (Dehouche, preprint). Not yet read.
