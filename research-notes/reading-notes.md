@@ -14,9 +14,38 @@ the EPUB+ Reader.
     illustrated long-form posts on keeping human thinking independent as AI advances; frames it as underneath
     disempowerment and loss of control. Its author reportedly got a BlueDot grant, and it is much less technical.
     A useful model for a grant that isn't an ML project.
+    A passage Andrew saved (same section as the Choi quote, below; summarised here, not quoted): after describing
+    LLM attention-monitoring tools, the author points to simpler fixes with evidence. A review of 100+ RCTs finds at
+    least small effects of mindfulness-based interventions on executive and sustained attention. Nature exposure
+    restores directed attention ("soft fascination", from attention restoration theory). Blocking mobile internet
+    raised sustained attention by about as much as ten years of age-related decline (likely Castelo et al., PNAS
+    Nexus 2025; verify). The punchline: try mindfulness, nature sounds or a phone blocker before letting an LLM watch
+    your screen. *Claude's note:* direct support for what Whitespace offers (meditation and nature sound as attention
+    training), and a gentle counterpoint to tool-first fixes. Also a natural opening for reaching out to Allegra.
   - [Buddhism & AI Initiative](https://buddhismai.substack.com/) (Substack, about 2 posts a month): Buddhist
     interdependence, compassion and relational ethics applied to AI, including alignment research inspired by Buddhist
     principles. Close to the axiom's relational framing; posts include "AI Is a Dharma Gate" and "Clinging to the Chat".
+    - **"Machines of Loving Grass: notes from the Flourishing & AI retreat at Broughton Sanctuary"**
+      ([post](https://buddhismai.substack.com/p/the-robot-on-the-lawn), Buddhism & AI Initiative with Chris
+      Scammell, Nov 30 2026; read via a fetch). Opens with "what is flourishing?", which Andrew reads as a version of
+      "what is better?" (see `what-is-better-framing.md`). Its tentative answer: flourishing as a state of being
+      (spaciousness, joy, meaning) that has to include the world's suffering, with the relation between light and dark
+      as a compass; the retreat's answer, Trungpa's "basic goodness", is treated as a starting point, not an end.
+      Claims: in the near term human alignment matters more than AI alignment; developers need contemplative practice
+      to keep "directional clarity"; AI does not yet reduce papanca (conceptual proliferation), and undoing it would
+      need non-conceptual introspection. Mentions the Hugging Face incident as a sign of AIs forming "illusory
+      selves" (no source given). Cites arXiv 2504.15125, "Contemplative Artificial Intelligence" (queue it; check
+      authors). *Claude's note:* "human alignment first" is Andrew's own reason for building Whitespace; and like the
+      axiom it refuses a discrete definition of flourishing, but it offers no mechanism, which is the gap our trials
+      work on.
+    - **"What is Papañca?"** ([Lion's Roar](https://www.lionsroar.com/what-is-papanca/), Andrew Olendzki; date not
+      shown; read via a fetch), linked from the flourishing post. Papañca is the mind's spreading-out from any
+      object into repetitive, often illusory commentary that blocks calm and clarity. Source: MN 18 (Madhupindika,
+      "Honeyball" sutta) and Dhammapada 254. The chain: contact, then feeling, perception, thought, then
+      proliferation, each step further from things as they are. Meditation, steadying on the breath and seeing
+      consciousness as a sequence of states, lets it settle into non-proliferation. *Claude's note:* a 2,500-year-old
+      model of the loop between perception and elaboration, close to the predictive-processing framing in the BlueDot
+      answer; and the plain mechanism behind what Whitespace sessions try to do.
   - [NYT, Sep 29 2026](https://www.nytimes.com/2026/09/29/us/anthropic-claude-morals-ai.html), reportedly titled
     "Anthropic Wants Claude to Be Moral. Is Religion Really the Answer?": on Anthropic consulting religious scholars
     (under NDA) for Claude's constitution. Paywalled; not yet read.
@@ -41,6 +70,15 @@ the EPUB+ Reader.
     shift employer payroll tax to corporate tax, VAT, capital gains as ordinary income, wealth tax. No AI values
     content. Ties to the conscience-tax question and to market design as incentive design: the rules reward
     displacement without anyone choosing it.
+  - **Choi et al., "State Your Intention to Steer Your Attention: An AI Assistant for Intentional Digital Living"**
+    (KAIST, UT Austin, Yonsei; CHI '26; [arXiv 2510.14513](https://arxiv.org/abs/2510.14513)). Andrew found it quoted
+    in the Field Guide to Thinking (above). Intent Assistant asks the user for an intention, then has an LLM compare on-screen activity
+    (screenshots, app titles, URLs) with it and nudges when they diverge. IntentionBench: about 77 hours of on- and
+    off-task computer use (50 tasks, 14 apps, 32 sites); reported accuracy 0.878 and F1 0.845. Three-week field study,
+    22 people, against a rule-based reminder and a passive log. Code and data said to be at intentassistant.github.io.
+    Figures from search summaries of v1 to v3; not yet read in full. *Claude's note:* the human mirror of our trials:
+    a stated intention checked against what actually gets done. Stillwater's intention-setting does the first half,
+    and it is the same gap the axiom names between intention and action.
 - **Andrew, on Shipper's "framer vs framed":** an interesting way to touch on what he would call **dynamic quality**,
   or even consciousness, without getting into all the baggage associated with it.
 
