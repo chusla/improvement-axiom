@@ -28,6 +28,7 @@
 //   node beat.mjs link    --station nu --number 12 --pr 562 [--url <pull URL>]   # link the ticket to its PR, so "Preview this change" has it
 //   node beat.mjs go      --station nu --ticket NU-12 --said "build it and merge"   # Andrew said go in this session: record his words (bridge/0059)
 //   node beat.mjs stale   --station nu                      # open tickets whose PR has merged or closed: move them, with a comment
+//   node beat.mjs waiting --station msc                     # tickets ready to try that ask the client nothing, so no checklist shows them
 //   node beat.mjs carried --station msc [--branch sandbox] [--dry]   # tickets at merged a sync carried, ones resting; 30 days untouched closes
 //   node beat.mjs commitments --station msc [--by G4 --order G0,G1,G2,D1,D2,D3,D4,G3,D5,D6,D7,G4,D8,D9,D10,D11,G5]   # launch commitments; exits 1 while one due is open
 //   node beat.mjs consolidate --station msc [--apply]      # put an existing board in order around its tickets: asks, document links, a todo list
@@ -100,7 +101,25 @@ const REQUIRED = ['BRIDGE_URL', 'BRIDGE_ANON_KEY', 'BRIDGE_EMAIL', 'BRIDGE_PASSW
 // the claim check that no longer argues with "development closed it".
 // Bumped 2026-10-23: `doc-answer` (an answered document comment is marked and stays listed, bridge/0057),
 // the migration-edit guard, and the kit grants as their own migration (0004).
-export const KIT_VERSION = '2026-11-23.1'
+export const KIT_VERSION = '2026-12-10.2'
+
+/**
+ * Andrew's time zone (Andrew, 2026-11-26: "all stations should know users time zone, like i'm in HST"). Hawaii has
+ * no daylight saving, so HST is UTC-10 all year. The Bridge, GitHub and logs give UTC; a station converts before it
+ * writes a time to him.
+ */
+export const ANDREW_TIME_ZONE = 'Pacific/Honolulu'
+
+/** The time now where Andrew is, on every beat, so a station never has to work it out from UTC. */
+export function andrewClock(now = new Date()) {
+  const part = (o) => new Intl.DateTimeFormat('en-US', { timeZone: ANDREW_TIME_ZONE, ...o }).format(now)
+  const time = part({ hour: 'numeric', minute: '2-digit', hour12: true }).replace(' AM', ' am').replace(' PM', ' pm')
+  return {
+    zone: ANDREW_TIME_ZONE,
+    now: `${part({ weekday: 'short' })} ${part({ day: 'numeric' })} ${part({ month: 'short' })}, ${time} HST`,
+    say: 'Write every time for Andrew in HST (UTC-10, no daylight saving), with "HST" after it.',
+  }
+}
 
 // kitBehind lives in board.mjs now, shared with The Pass; re-exported so existing importers hold.
 export { kitBehind }
@@ -180,7 +199,7 @@ export function parseArgs(argv) {
 
 /** What `beat` sends. Anything not named is left alone by station_beat, so undefined is a value. */
 export function beatPayload(args) {
-  if (!args.station) throw new Error('--station is required: a key from the roster in docs/stations.md (itk | msc | nu | ws | wsweb | o2a | q2c)')
+  if (!args.station) throw new Error('--station is required: a key from the roster in docs/stations.md (itk | msc | nu | ws | wsweb | o2a | q2c | ax | vl)')
   const p = { p_key: String(args.station).toLowerCase() }
   if (args.label) p.p_label = args.label
   if (args.state) p.p_state = args.state
@@ -209,7 +228,7 @@ export function kitchenSlug(args, envVars = process.env) {
 /** The station key every ticket command needs. */
 function stationKey(args) {
   const key = String(args.station === true ? '' : args.station || '').trim().toLowerCase()
-  if (!key) throw new Error('--station is required: a key from the roster in docs/stations.md (itk | msc | nu | ws | wsweb | o2a | q2c)')
+  if (!key) throw new Error('--station is required: a key from the roster in docs/stations.md (itk | msc | nu | ws | wsweb | o2a | q2c | ax | vl)')
   return key
 }
 
@@ -374,7 +393,7 @@ export async function beat(args) {
   }).catch(() => null)
   const { you, brief, kit } = briefStatus(hello)
   return {
-    you, brief, kit,
+    you, brief, kit, clock: andrewClock(),
     line: { state: row?.state, chit: row?.chit, note: row?.note, eta_at: row?.eta_at, last_seen_at: row?.last_seen_at },
   }
 }
@@ -1189,6 +1208,42 @@ export async function stale(args, prState = ghPrState) {
   return { count: todo.length, todo, ...(unread.length ? { unread: `couldn't read ${unread.join(', ')} with gh here` } : {}) }
 }
 
+/** The columns where a ticket is the client's to try or decide. */
+export const CLIENT_COLUMNS = ['testing', 'awaiting_confirmation']
+
+/**
+ * Tickets ready for the client that their Daily Checklist doesn't show (MSC, 2026-12-09: Rachael couldn't find
+ * MSC-SAND-402). "Waiting on you" shows a ticket that asks the client something; one at testing with no ask is in
+ * nobody's to-do. Since bridge/0072 a move into these columns writes the ask itself; this finds the ones from before,
+ * and any a station turned to development since. A ticket waiting on Andrew is his, and left out.
+ */
+export function unaskedFrom(tickets, envRefs = {}, station = '') {
+  const out = []
+  for (const t of tickets) {
+    if (!CLIENT_COLUMNS.includes(t.status) || t.is_backlog || t.waiting_on === 'andrew') continue
+    if (t.waiting_on === 'client' && (t.ask || t.ask_detail)) continue
+    const ref = refIn(station, t.ticket_number, t.source, envRefs)
+    const line = t.status === 'testing' ? 'Try it and tell us if it works.' : 'Look over this change, then approve or reject it.'
+    out.push({
+      ref, status: t.status, waiting_on: t.waiting_on ?? null, title: t.title, updated_at: t.updated_at,
+      do: `ask --number ${ref} --on client --ask "${line}" (say what to try, and where), or status --to verified / closed if nobody will try it`,
+    })
+  }
+  return out
+}
+
+/** Tickets ready for the client that ask them nothing. */
+export async function waiting(args) {
+  const ctx = await onBoard(args)
+  const p = encodeURIComponent(ctx.station)
+  const tickets = await ctx.call(
+    `board_tickets?kitchen_id=eq.${ctx.kitchen}&project=eq.${p}&origin=eq.hosted&is_backlog=eq.false` +
+    `&status=in.(${CLIENT_COLUMNS.join(',')})` +
+    '&select=ticket_number,source,title,status,is_backlog,waiting_on,ask,ask_detail,updated_at&order=updated_at.asc&limit=500')
+  const todo = unaskedFrom(tickets, ctx.envRefs, ctx.station)
+  return { count: todo.length, todo }
+}
+
 /** A ticket left at `merged` longer than this is flagged: `merged` only means "on dev". */
 export const MERGED_REST_MS = 24 * 60 * 60 * 1000
 /**
@@ -1423,10 +1478,16 @@ export async function ask(args) {
   // The questions (bridge/0062): from --file, or the quick form --ask "…" --options "A*|B" --why "…".
   let text = clear ? null : typeof args.ask === 'string' ? args.ask.replace(/\s+/g, ' ').trim() : null
   let detail = null
+  // Who answers, in the quick form: --for "Kas|Aaron" (--all when each must), or --for-role "Product and design",
+  // filled from the people this project lists in lodestar.config.json (VL, 3 Dec 2026).
+  const forFlag = typeof args.for === 'string' || typeof args['for-role'] === 'string'
+    ? { names: typeof args.for === 'string' ? args.for.split('|').map((x) => x.trim()).filter(Boolean) : [], all: args.all === true || args.all === 'true', role: typeof args['for-role'] === 'string' ? args['for-role'] : undefined }
+    : undefined
+  const people = projectPeople()
   if (!clear && typeof args.file === 'string') {
-    ;({ ask: text, detail } = normalizeAsk(JSON.parse(fs.readFileSync(args.file, 'utf8'))))
-  } else if (!clear && text && (typeof args.options === 'string' || typeof args.why === 'string')) {
-    ;({ ask: text, detail } = normalizeAsk({ questions: [{ text, why: typeof args.why === 'string' ? args.why : undefined, options: optionsFromFlag(args.options) }] }))
+    ;({ ask: text, detail } = normalizeAsk(JSON.parse(fs.readFileSync(args.file, 'utf8')), { people }))
+  } else if (!clear && text && (typeof args.options === 'string' || typeof args.why === 'string' || forFlag)) {
+    ;({ ask: text, detail } = normalizeAsk({ questions: [{ text, why: typeof args.why === 'string' ? args.why : undefined, options: optionsFromFlag(args.options) }], ...(forFlag ? { for: forFlag } : {}) }, { people }))
   }
   if (text && text.length > 200) throw new Error(`an ask is one line: ${text.length} characters, at most 200`)
   const ctx = await onBoard(args)
@@ -1452,6 +1513,11 @@ export async function ask(args) {
     ...(again ? { asked_again: 'its earlier answers were complete, so this asks again with none' } : {}),
     ...(row.ask_detail ? { questions: row.ask_detail.questions.map((q) => `${q.text} [${[...q.options.map((o) => o.label + (o.recommended ? '*' : '')), ...(q.other === false ? [] : [q.other])].join(' | ')}]`) } : {}),
   }
+}
+
+/** The people this project lists in lodestar.config.json, with the part each plays: `[{ name, role }]`. */
+function projectPeople() {
+  try { const p = JSON.parse(fs.readFileSync('lodestar.config.json', 'utf8'))?.people; return Array.isArray(p) ? p : [] } catch { return [] }
 }
 
 /**
@@ -1826,6 +1892,98 @@ export async function mayMerge(args, run = spawnSync) {
   return { url: pr.url, ...mergeVerdict({ policy: await mergePolicy(ctx), pr, files, ticket, managed, domainWords }) }
 }
 
+/** What a wipe can't reach, said every time so nobody reads the counts as the whole story. */
+export const PURGE_CANNOT_REACH = [
+  'emails already sent (digests and client notices)',
+  "the database's point-in-time backups, until they age out",
+  'copies in session transcripts and local checkouts',
+  'a mention by a name not given in --terms',
+  "what `kept` counts: mentions inside other projects' tickets, documents and mail, and in station briefs",
+]
+
+/** Paths in one Storage API delete. */
+const PURGE_FILE_BATCH = 500
+
+/** What `purge` sends to purge_project (bridge/0069). Without --apply it only counts. */
+export function purgePayload(args) {
+  const project = typeof args.project === 'string' ? args.project.trim().toLowerCase() : ''
+  if (!project) throw new Error('--project is required: the key of the project to wipe, as in docs/stations.md')
+  const apply = args.apply === true && args.dry !== true
+  if (apply && typeof args.confirm !== 'string') {
+    throw new Error(`--apply needs --confirm ${project}: the key again, so a wipe is never one flag away`)
+  }
+  const terms = typeof args.terms === 'string' ? args.terms.split(',').map((t) => t.trim()).filter(Boolean) : []
+  return {
+    p_project: project, p_confirm: typeof args.confirm === 'string' ? args.confirm.trim().toLowerCase() : null,
+    p_apply: apply, p_drop: args.drop === true, p_kitchen: kitchenSlug(args), p_terms: terms,
+  }
+}
+
+/**
+ * The wipe's steps, with the Bridge call and the file removal passed in. Files go before the rows can: once the
+ * project row is gone nothing could list them again, so with --drop it wipes first, removes the files, and only
+ * then drops. A file failure stops it with the rows still there, and the same command finishes the job.
+ */
+export async function purgeRun(body, { call, removeFiles }) {
+  if (!body.p_apply) return { out: await call(body), removed: 0 }
+  const out = await call({ ...body, p_drop: false })
+  const files = Array.isArray(out?.files) ? out.files : []
+  let removed = 0
+  for (let i = 0; i < files.length; i += PURGE_FILE_BATCH) {
+    try {
+      removed += await removeFiles(files.slice(i, i + PURGE_FILE_BATCH))
+    } catch (err) {
+      throw new Error(`the rows are wiped, but removing files stopped at ${removed} of ${files.length} (${err.message || err}). ` +
+        'Nothing was dropped. Run the same command again to finish.')
+    }
+  }
+  if (!body.p_drop) return { out, removed }
+  const dropped = await call(body)
+  return { out: { ...dropped, rows: { ...out.rows, stations: dropped.rows?.stations, projects: dropped.rows?.projects } }, removed }
+}
+
+/**
+ * The kill switch: wipe a project from the Bridge (Andrew, 2026-11-26, on VeraLayer under NDA: "content may appear
+ * but we need a kill switch to delete all"). The database side is one owner-only function, purge_project; this
+ * command calls it, then removes the project's files from the line bucket, which SQL can't do.
+ *
+ *   beat purge --project vl --terms "VeraLayer,Kas"                       # counts what a wipe would remove; removes nothing
+ *   beat purge --project vl --terms "VeraLayer,Kas" --confirm vl --apply  # removes it all; the key stays reserved
+ *   ... --apply --drop                                                    # and the project and station rows too
+ *
+ * --terms are names that mean the project without a ref (three characters or more, any case). They match inside words
+ * ("Kas" hits "Kasey"), so start with the most distinctive name, read the counts, and add names one at a time. Re-runnable.
+ */
+export async function purge(args) {
+  const body = purgePayload(args)
+  const e = env()
+  const tok = await token(e)
+  const { out, removed } = await purgeRun(body, {
+    call: (b) => rest(e, tok, 'rpc/purge_project', { method: 'POST', body: JSON.stringify(b) }),
+    removeFiles: async (paths) => {
+      const r = await fetch(`${e.url}/storage/v1/object/line`, {
+        method: 'DELETE',
+        headers: { apikey: e.key, authorization: `Bearer ${tok}`, 'content-type': 'application/json' },
+        body: JSON.stringify({ prefixes: paths }),
+      })
+      const text = await r.text()
+      if (!r.ok) throw new Error(`${r.status}: ${text.slice(0, 200)}`)
+      return (text ? JSON.parse(text) : []).length
+    },
+  })
+  const rows = out?.rows ?? {}
+  const files = Array.isArray(out?.files) ? out.files.length : 0
+  const terms = body.p_terms.length ? ` --terms "${body.p_terms.join(',')}"` : ''
+  return {
+    project: out?.project, terms: out?.terms ?? [], applied: !!out?.applied, dropped: !!out?.dropped,
+    rows, total: Object.values(rows).reduce((a, b) => a + Number(b || 0), 0),
+    kept: out?.kept ?? {},
+    files: body.p_apply ? { found: files, removed } : { found: files },
+    cannot_reach: PURGE_CANNOT_REACH,
+    ...(body.p_apply ? {} : { next: `Nothing was removed. A wipe is Andrew's call; on his word: node scripts/beat.mjs purge --project ${out?.project}${terms} --confirm ${out?.project} --apply` }),
+  }
+}
+
 // ── CLI ────────────────────────────────────────────────────────────────────
 // pathToFileURL, not `file://${argv[1]}` — the latter never matches import.meta.url on Windows,
 // so the block silently never ran and the script exited 0 having done nothing. argv[1] is
@@ -1836,12 +1994,12 @@ const entrypoint = process.argv[1]
 
 /**
  * `--dry` on a command that has no dry run is refused before anything happens. MSC ran `beat comment … --dry` expecting
- * a preview, and the comment posted on MSC-DEV-364 (2026-11-13). `consolidate` previews unless `--apply`.
+ * a preview, and the comment posted on MSC-DEV-364 (2026-11-13). `consolidate` and `purge` preview unless `--apply`.
  */
-export const DRY_RUNS = ['carried']
+export const DRY_RUNS = ['carried', 'purge']
 export function dryRefusal(cmd, args) {
   if (args.dry === undefined || args.dry === false || DRY_RUNS.includes(cmd)) return null
-  return `${cmd} has no --dry, so nothing was done. Dry runs: ${DRY_RUNS.join(', ')}; consolidate shows its plan unless --apply.`
+  return `${cmd} has no --dry, so nothing was done. Dry runs: ${DRY_RUNS.join(', ')}; consolidate and purge show their plan unless --apply.`
 }
 
 if (entrypoint && import.meta.url === entrypoint) {
@@ -1852,7 +2010,7 @@ if (entrypoint && import.meta.url === entrypoint) {
     console.error(refused)
     process.exitCode = 2
   }
-  const COMMANDS = { beat, brief, fires, calls, heard, say, roll, bell, watch, line, photo, look, mirror, ticket, tickets, comment, go, status, link, stale, carried, commitments, ask, answer, consolidate, 'doc-link': docLink, park, explain, unexplained, fresh, doc, docs, 'doc-comments': docComments_, 'doc-resolve': docResolve, 'doc-answer': docAnswer, 'may-merge': mayMerge, 'publish-brief': publishBrief }
+  const COMMANDS = { beat, brief, fires, calls, heard, say, roll, bell, watch, line, photo, look, mirror, ticket, tickets, comment, go, status, link, stale, carried, commitments, ask, answer, consolidate, 'doc-link': docLink, park, explain, unexplained, fresh, doc, docs, 'doc-comments': docComments_, 'doc-resolve': docResolve, 'doc-answer': docAnswer, 'may-merge': mayMerge, 'publish-brief': publishBrief, purge, waiting }
   const run = refused ? null : COMMANDS[cmd]
   if (refused) {
     // said above; nothing runs

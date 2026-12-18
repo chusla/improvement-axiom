@@ -1,5 +1,5 @@
 {
-  "lodestar": null,
+  "lodestar": "0.1.0+701d3d6",
   "deployedAt": "2026-11-26T18:38:35.809Z",
   "files": {
     "scripts/lodestar/launch-preflight.mjs": {
@@ -15,17 +15,17 @@
     "scripts/beat.mjs": {
       "src": "../apps/pass/bridge/beat.mjs",
       "category": "station",
-      "hash": "5df4f0e37375636c"
+      "hash": "cd3df207dd1c2bc2"
     },
     "scripts/board.mjs": {
       "src": "../apps/pass/bridge/board.mjs",
       "category": "station",
-      "hash": "6dca8e8aaa037525"
+      "hash": "f3a34506fb94c1dc"
     },
     ".claude/skills/station/SKILL.md": {
       "src": "../.claude/skills/station/SKILL.md",
       "category": "station",
-      "hash": "6166c97c86a4eab6"
+      "hash": "d164fc90258d2f1c"
     },
     ".claude/skills/zid-proof/SKILL.md": {
       "src": "doctrine/skills/zid-proof/SKILL.md",
@@ -50,16 +50,11 @@
     ".claude/skills/search-ready-public-pages/SKILL.md": {
       "src": "doctrine/skills/search-ready-public-pages/SKILL.md",
       "category": "station",
-      "hash": "00cf082b0a771415"
-    }
-  },
-  "partial": {
-    "station": {
-      "lodestar": "0.1.0+6446d79",
-      "at": "2026-11-26T18:38:35.799Z"
+      "hash": "a1ff652245d0db4d"
     }
   },
   "categories": [
     "station"
-  ]
+  ],
+  "updatedAt": "2026-12-18T20:07:32.639Z"
 }
