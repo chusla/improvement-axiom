@@ -10,11 +10,24 @@ page, in code or in a no-code builder like Bubble, in every project Lodestar rea
 did this same work on their own: MSC's search-data test (16 Sep 2026), Whitespace's landing pass
 (15 Oct 2026) and Quiz2Coin's fixes in Bubble (18 Nov 2026). This is what they agree on.
 
+## Check it the way a stranger gets it
+
+Check logged out, on the live site, in the rendered page.
+
+- **Every public address without parameters shows real content to a logged-out visitor:** no error screen,
+  and nothing that starts by itself. Where a page needs a choice first, give it an intro with a button.
+- **`noindex` appears only on true error states.** Check the rendered page, not the source: a script inside
+  a hidden block can still run and add it.
+- **A page that doesn't exist returns a real 404.**
+- **After a deploy, check again on live.** For a new brand, also look it up in the website reputation
+  scanners.
+
 ## Every page
 
-1. **Its own title and description.** Title 10–90 characters, description 50–180. No two pages share
+1. **Its own title and description.** Title 10–90 characters (aim for about 60), description 50–180. No two pages share
    either. A page built from a template takes them from its data: "[quiz] Quiz: Play Free on Quiz2Coin".
-2. **One H1 that says what the page is**, then H2s for its sections. A slogan is not an H1.
+2. **One H1 that says what the page is**, then H2s for its sections. A slogan is not an H1. Give each landing
+   page a few real sentences, and don't fill it with repeated near-identical cards.
 3. **One address per page.** A canonical link on every page; one host (www goes to the bare domain, or
    the reverse); tracking copies like `?ref=` point at the clean address. A translated page points at
    itself and lists the others with `hreflang`.
@@ -24,11 +37,15 @@ did this same work on their own: MSC's search-data test (16 Sep 2026), Whitespac
 6. **Anything that goes to another page is a real link** (`<a href>`), so a crawler can follow it. The
    one exception is a button that must run a check first (eligibility, a replay rule); write down why.
 7. **Pinch-zoom works.** No `user-scalable=no`, no `maximum-scale=1`.
+8. **The right `lang` on the page.**
+9. **The title is still right after the page loads,** logged out and logged in. Scripts can overwrite it.
+10. **An icon-only link has a name.** Check contrast and tap-target size.
+11. **No developer comments or internal notes in the page source.**
 
 ## Structured data (JSON-LD)
 
 - **Homepage:** `Organization` (name, logo, and `sameAs` listing only the profiles the site really links
-  to) and `WebSite`. An app adds `MobileApplication` with its real prices. A blog post adds `Article` with
+  to, matching the footer's social links letter by letter) and `WebSite`. An app adds `MobileApplication` with its real prices. A blog post adds `Article` with
   its real date.
 - **A script writes the head block between markers** (`<!-- seo:begin -->` … `<!-- seo:end -->`), so
   running it again replaces the block instead of adding a second copy.
@@ -60,6 +77,10 @@ An FAQ is where a site answers the questions people type into search and ask ass
 - **`lastmod` is the date the page really changed**, from git or the post's own date. Stamping every page
   with the build time teaches Google to ignore the field. Google ignores `priority` and `changefreq`.
 - **Translations are listed with `hreflang` alternates** in the sitemap as well as in the page.
+- **Pages built from data are in it too** (a quiz, a listing), not only the fixed ones. List only the ones that
+  are real public pages, not every database record.
+- **Fetch each sitemap after adding it.** Bubble served an uploaded `.xml` file at the site root as empty; a
+  plain-text list of addresses worked.
 
 ## robots.txt
 
@@ -79,16 +100,27 @@ An FAQ is where a site answers the questions people type into search and ask ass
 
 ## Mobile speed
 
-Measure with Lighthouse on mobile and slow 4G, before and after, and put both numbers in the change.
+Measure on mobile and slow 4G, before and after, and put both numbers in the change. Targets: LCP 2.5 s,
+INP 200 ms, CLS 0.1.
+
+- **Preload the largest image and never lazy-load it.** Size and compress every image.
+- **Don't send a visitor data they don't need.** A long list makes the page heavy and can leak information.
 
 - **Heavy libraries load when someone needs them, not for every visitor.** Quiz2Coin's sign-in wallet
   library now loads on Log In, and the page went from 11.8 MB to 5.6 MB.
 - **Hold space for anything that arrives late** (banners, sliders), so the page doesn't jump. Quiz2Coin's
   layout shift went from 0.36 to 0.007.
-- **No debug tools on a live page.** A debug console had shipped inside a slider.
+- **No debug tools or unused plugins on a live page.** A debug console had shipped inside a slider.
 - **Each tracking tag loads once.** Quiz2Coin had two tag managers, two analytics tags and two of each ad
   pixel. Ad pixels go through the tag manager and fire after cookie consent.
 - **Fonts are licensed for the web.** Apple's SF Pro isn't; use a free one such as Inter.
+
+## Other languages
+
+- **Test every language at phone, tablet and desktop widths.** Long words wrap and move the layout.
+- **Never size or hide an element from a height that its own text changes.** It loops and flickers.
+- **An empty translation falls back to the default language.** Check each field holds the language it says.
+- **To rank in another language, give it its own address,** listed with `hreflang`.
 
 ## Say only what is true
 
@@ -130,6 +162,10 @@ the test until its line is removed, so the list only ever shrinks.
   on chusla/quiz2coin, fixes B1–B14 and the DNS blockers.
 - **Andrew, 19 Nov 2026:** "the SEO enhancements for quiz2coin are quite good for general use as an
   example".
+
+- **Quiz2Coin** (29 Nov 2026, audit and fixes): `docs/seo-landing-checklist.md` on chusla/quiz2coin. The
+  logged-out checks, the language rules and the speed targets. Andrew asked for it to be kept for future
+  landing pages and apps.
 
 Related: agent-ready-public-pages (the same pages, for AI assistants), zid-proof (the words) and
 kelly-proof (the composition).

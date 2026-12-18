@@ -90,7 +90,7 @@ const clip = (v, n, what) => {
  * `for`, `where`, `link`, `steps`, `checks` and `by` belong to the whole ask, never inside a question. Any key the
  * checklist doesn't show is refused, so nothing is dropped without a word.
  */
-export function normalizeAsk(input) {
+export function normalizeAsk(input, { people = [] } = {}) {
   if (!input || typeof input !== 'object') throw new Error('an ask is an object with questions')
   const single = !Array.isArray(input.questions) && !!input.text
   const qs = Array.isArray(input.questions) ? input.questions : single ? [input] : []
@@ -151,9 +151,11 @@ export function normalizeAsk(input) {
   const detail = { v: 1, questions }
   const who = input.for
   if (who) {
-    const names = (Array.isArray(who.names) ? who.names : [who.names]).map((n) => clip(n, 60, 'a name')).filter(Boolean)
+    const role = clip(who.role, 60, 'a role')
+    let names = (Array.isArray(who.names) ? who.names : [who.names]).map((n) => clip(n, 60, 'a name')).filter(Boolean)
+    if (role && !names.length) names = holdersOf(role, people)
     if (names.length > ASK_LIMITS.names) throw new Error(`at most ${ASK_LIMITS.names} people on one ask`)
-    if (names.length) detail.for = { names, all: who.all === true }
+    if (names.length) detail.for = { names, all: who.all === true, ...(role ? { role } : {}) }
   }
   const where = clip(input.where, ASK_LIMITS.line, 'where')
   if (where) detail.where = where
@@ -181,6 +183,22 @@ export function normalizeAsk(input) {
   const words = JSON.stringify(detail) + ask
   if (SECRETISH.test(words)) throw new Error('an ask never asks for a password, key or token: send a secure link for that, and ask "Have you used the secure link?"')
   return { ask, detail }
+}
+
+/**
+ * Who holds a role, from the `people` a project lists in lodestar.config.json:
+ * `[{ "name": "Aaron", "role": "Product and design" }]`. Case doesn't matter. Throws, naming the roles there are,
+ * when nobody holds it, so an ask never goes to nobody (VL, 3 Dec 2026: "Aaron is chief product and design").
+ */
+export function holdersOf(role, people = []) {
+  const want = String(role ?? '').trim().toLowerCase()
+  const list = Array.isArray(people) ? people : []
+  const names = list.filter((p) => p && String(p.role ?? '').trim().toLowerCase() === want).map((p) => String(p.name ?? '').trim()).filter(Boolean)
+  if (names.length) return names
+  const roles = [...new Set(list.map((p) => String(p?.role ?? '').trim()).filter(Boolean))]
+  throw new Error(roles.length
+    ? `nobody in lodestar.config.json people has the role "${role}"; the roles there are ${roles.map((r) => `"${r}"`).join(', ')}`
+    : `no people are listed in lodestar.config.json, so the role "${role}" can't be found: add "people": [{ "name": "…", "role": "${role}" }]`)
 }
 
 /** `--options "Three days before*|The day before"`: the quick form, * marking the recommended answer. */

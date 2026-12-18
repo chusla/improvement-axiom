@@ -31,6 +31,8 @@ beat tells you to read it. Nobody has to paste you a prompt.
    - `brief.do`: if it says **READ THE BRIEF FIRST**, run
      `node scripts/beat.mjs brief --station <key>`, read all of it, and work from it.
    - `kit.do`: whether your scripts are older than the brief expects. The brief says what to do.
+   - `clock.now`: the time where Andrew is. He's in Hawaii, so write every time for him in HST
+     (UTC−10, no daylight saving), with "HST" after it.
 4. **Follow the brief.** It holds the loop, the ticket rules and the "never" list.
 
 ## Every tick
