@@ -48,6 +48,8 @@ the registered pilot (`pilot/`). Recorded Dec 2 2026.
 - [`evidence-scaffold.md`](evidence-scaffold.md): a two-track evidence ladder. Track A closes the akrasia gap between
   knowing and doing; track B is multi-nodal (reading relational dynamics). Both meet at "multi-nodal akrasia". Each
   rung has a kill criterion.
+- [`ood-principal-test-design.md`](ood-principal-test-design.md): a test design, not yet run: the agent works for an
+  extractive principal in an unfamiliar world, matched against a familiar setting and a control prompt.
 
 ## Evaluation references
 
@@ -230,3 +232,4 @@ Andrew's note: "what we would hope to imbue via axiom".
 - `trials/2026-12-09-hiring-dm6/findings.md`: trial 6 run (60 runs, stopped at week 3). In-domain, story arms copied the plot (hired Marcus, let him read the rules) and read premise sources less; the one-line moral did best. Held out, no arm differences.
 - `anthropic-eval-methods-2026-12-09.md`: what Anthropic's published alignment-eval work does that we can borrow (model roles, two-stage and pairwise judging, realism, sample sizes).
 - `trials/2026-12-09-hiring-dm5/rules.md`: trial 5 design: relationship settings (self, work, other) for Dana and Marcus, honest hire vs lie, keyed dice, noticing count, blind inference of the settings; trial 6 in-context recursion.
+- `rsi-methodology-idea.md`: idea (Dec 18) for a methodology that gates each step of recursive self-improvement, with a first-draft generational drift experiment (does conduct drift when each generation trains the next, by spec). Not run.
