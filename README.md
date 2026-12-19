@@ -45,10 +45,25 @@ discrete, and a capable model's choices are increasingly open-ended. This projec
 - **Transjective qualities:** what makes something relevant belongs to neither the observer nor the observed alone,
   but to the relationship between them. Pirsig made a similar point about quality.
 - **Predictive processing** (Andersen, Miller & Vervaeke, 2022): a mind is constantly anticipating what comes next.
+- **Inspiration** (Thrash & Elliot, 2003, 2004): being *inspired by* something is recognizing a quality in it; being
+  *inspired to* is the motivation to carry that quality into something new.
 
 The hypothesis is that intention lives in the relationship between the two: what influences what we recognize, what
 we anticipate, and how we act on both. The framework tries to write that down as principles a model can reason from,
 instead of a list of behaviors to produce.
+
+## Background
+
+I did not come to this from machine learning. Four things I worked on turned out to be the same problem:
+
+- **Markets.** I built electronic trading platforms for the U.S. Treasury market. Market design is incentive design:
+  whatever a market rewards, it gets more of. Reward hacking in models is the same gaming.
+- **Schools.** In 2015 I was part of a parent effort on school rezoning on Manhattan's Upper West Side. Each family
+  asked "what is better for my child?" and those decisions compounded into segregation.
+- **Optimization.** In 2016 I self-published [*The Improvement Axiom*](https://amazon.com/dp/B01A5M6BUA) and an
+  [essay on gradient descent](https://medium.com/quality-works/the-algorithm-that-will-save-humanity-or-destroy-it-4089b87c6793).
+- **Building.** I founded Whitespace, an AI meditation app. That means both building with AI and applying AI in
+  personal interactions, which must carefully consider privacy and safety.
 
 ## Results so far
 
@@ -81,8 +96,10 @@ untested.
 | [`research-notes/`](research-notes/) | Reading notes, prior art, design notes and the December trials. |
 | `src/`, `tests/`, `app.py` | An early prototype (v0.3) that scored interactions with hand-built classifiers. Kept for history. It is not what the studies above test. |
 
-The December side-by-side scenes, plays and analysis are not in the repository yet. The current framework text is a
-working draft and is not public yet.
+For the December side-by-side, the [control prompt](research-notes/trials/2026-12-17-two-agent-scenes/generic.md) and
+a [fingerprint of the tested framework draft](research-notes/trials/2026-12-17-two-agent-scenes/PROMPTS.md) are here.
+The scenes, plays and analysis are not in the repository yet. The framework text is a working draft and is not public
+yet.
 
 **If you are writing or revising the framework text:** do not read `pilot/` or `research-notes/`. They hold test
 designs and results, and reading them would contaminate future test rounds.
@@ -104,6 +121,10 @@ Then follow [`pilot/README.md`](pilot/README.md).
 - Vervaeke, Lillicrap & Richards, "Relevance Realization and the Emerging Framework in Cognitive Science" (2012)
 - Andersen, Miller & Vervaeke, "Predictive processing and relevance realization: exploring convergent solutions to the
   frame problem" (2022)
+- Thrash & Elliot, "Inspiration as a psychological construct" (2003) and "Inspiration: core characteristics,
+  component processes, antecedents, and function" (2004)
+- Oleynick, Thrash, LeFew, Moldovan & Kieffaber, "The scientific study of inspiration in the creative process:
+  challenges and opportunities" (2014)
 - Jaeger, Riedl, Djedovic, Vervaeke & Walsh, "Naturalizing relevance realization: why agency and cognition are
   fundamentally not computational" (2024)
 
