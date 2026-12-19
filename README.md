@@ -118,6 +118,8 @@ Then follow [`pilot/README.md`](pilot/README.md).
 
 ## Sources
 
+- Robert M. Pirsig, *Zen and the Art of Motorcycle Maintenance: An Inquiry into Values* (1974) and *Lila: An Inquiry
+  into Morals* (1991). The question of quality that this work starts from is his.
 - Vervaeke, Lillicrap & Richards, "Relevance Realization and the Emerging Framework in Cognitive Science" (2012)
 - Andersen, Miller & Vervaeke, "Predictive processing and relevance realization: exploring convergent solutions to the
   frame problem" (2022)
