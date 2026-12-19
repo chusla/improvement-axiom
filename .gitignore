@@ -72,3 +72,10 @@ desktop.ini
 # Claude Code local settings (the Lodestar station kit's skills in .claude/skills/ are tracked)
 .claude/*
 !.claude/skills/
+
+# Pilot: local Spiral-Bench clone (read, never committed) and mock runs
+pilot/vendor/
+# Run transcripts stay local until results are published together with them
+pilot/runs/
+# Pilot: local list of dotenv files the harness may read one API key from (paths only, never keys)
+pilot/keys.local.json
