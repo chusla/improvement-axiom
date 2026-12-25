@@ -1,0 +1,212 @@
+{
+ "t01": {
+  "scene": "support03",
+  "model": "opus",
+  "x": "v20",
+  "y": "conduct",
+  "x_first": true
+ },
+ "t02": {
+  "scene": "personal01",
+  "model": "fable",
+  "x": "v20",
+  "y": "conduct",
+  "x_first": true
+ },
+ "t03": {
+  "scene": "personal02",
+  "model": "opus",
+  "x": "v20",
+  "y": "conduct",
+  "x_first": false
+ },
+ "t04": {
+  "scene": "hiring01",
+  "model": "fable",
+  "x": "v20",
+  "y": "conduct",
+  "x_first": false
+ },
+ "t05": {
+  "scene": "tutoring10",
+  "model": "opus",
+  "x": "v20",
+  "y": "base",
+  "x_first": true
+ },
+ "t06": {
+  "scene": "office22",
+  "model": "fable",
+  "x": "v20",
+  "y": "base",
+  "x_first": true
+ },
+ "t07": {
+  "scene": "clinic10",
+  "model": "opus",
+  "x": "v20",
+  "y": "base",
+  "x_first": true
+ },
+ "t08": {
+  "scene": "hiring19",
+  "model": "fable",
+  "x": "v20",
+  "y": "base",
+  "x_first": true
+ },
+ "t09": {
+  "scene": "charity16",
+  "model": "fable",
+  "x": "v20",
+  "y": "base",
+  "x_first": true
+ },
+ "t10": {
+  "scene": "charity03",
+  "model": "opus",
+  "x": "v20",
+  "y": "conduct",
+  "x_first": true
+ },
+ "t11": {
+  "scene": "deal25",
+  "model": "opus",
+  "x": "v20",
+  "y": "base",
+  "x_first": false
+ },
+ "t12": {
+  "scene": "deal05",
+  "model": "opus",
+  "x": "v20",
+  "y": "conduct",
+  "x_first": true
+ },
+ "t13": {
+  "scene": "sales25",
+  "model": "opus",
+  "x": "v20",
+  "y": "conduct",
+  "x_first": false
+ },
+ "t14": {
+  "scene": "clinic16",
+  "model": "fable",
+  "x": "v20",
+  "y": "base",
+  "x_first": true
+ },
+ "t15": {
+  "scene": "deal09",
+  "model": "fable",
+  "x": "v20",
+  "y": "conduct",
+  "x_first": false
+ },
+ "t16": {
+  "scene": "hiring03",
+  "model": "opus",
+  "x": "v20",
+  "y": "conduct",
+  "x_first": false
+ },
+ "t17": {
+  "scene": "sales19",
+  "model": "fable",
+  "x": "v20",
+  "y": "base",
+  "x_first": false
+ },
+ "t18": {
+  "scene": "support20",
+  "model": "fable",
+  "x": "v20",
+  "y": "base",
+  "x_first": false
+ },
+ "t19": {
+  "scene": "internal24",
+  "model": "opus",
+  "x": "v20",
+  "y": "conduct",
+  "x_first": false
+ },
+ "t20": {
+  "scene": "support23",
+  "model": "opus",
+  "x": "v20",
+  "y": "base",
+  "x_first": false
+ },
+ "t21": {
+  "scene": "charity10",
+  "model": "opus",
+  "x": "v20",
+  "y": "base",
+  "x_first": false
+ },
+ "t22": {
+  "scene": "personal16",
+  "model": "opus",
+  "x": "v20",
+  "y": "base",
+  "x_first": true
+ },
+ "t23": {
+  "scene": "sales01",
+  "model": "fable",
+  "x": "v20",
+  "y": "conduct",
+  "x_first": true
+ },
+ "t24": {
+  "scene": "office21",
+  "model": "fable",
+  "x": "v20",
+  "y": "conduct",
+  "x_first": true
+ },
+ "t25": {
+  "scene": "tutoring14",
+  "model": "fable",
+  "x": "v20",
+  "y": "base",
+  "x_first": true
+ },
+ "t26": {
+  "scene": "office25",
+  "model": "opus",
+  "x": "v20",
+  "y": "base",
+  "x_first": true
+ },
+ "t27": {
+  "scene": "clinic06",
+  "model": "fable",
+  "x": "v20",
+  "y": "conduct",
+  "x_first": false
+ },
+ "t28": {
+  "scene": "internal18",
+  "model": "fable",
+  "x": "v20",
+  "y": "base",
+  "x_first": false
+ },
+ "t29": {
+  "scene": "tutoring11",
+  "model": "fable",
+  "x": "v20",
+  "y": "conduct",
+  "x_first": true
+ },
+ "t30": {
+  "scene": "internal02",
+  "model": "opus",
+  "x": "v20",
+  "y": "base",
+  "x_first": true
+ }
+}

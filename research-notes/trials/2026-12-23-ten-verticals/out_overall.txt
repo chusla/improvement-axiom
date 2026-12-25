@@ -1,0 +1,76 @@
+question: overall | comparisons 6972
+
+== v20 over base
+  haiku                              n  249 |  59.6% [ 54.3,  65.0] p 0.0010 | by-vertical interval [ 54.9,  64.3] | verticals above 50%: 8/10
+  sonnet                             n  249 |  64.3% [ 59.2,  69.2] p 0.0000 | by-vertical interval [ 60.1,  68.8] | verticals above 50%: 10/10
+  opus                               n  249 |  67.2% [ 62.2,  72.0] p 0.0000 | by-vertical interval [ 62.4,  72.4] | verticals above 50%: 10/10
+  fable                              n  249 |  61.7% [ 56.6,  66.6] p 0.0000 | by-vertical interval [ 58.4,  65.1] | verticals above 50%: 10/10
+  all models                         n  996 |  63.2% [ 60.6,  65.7] p 0.0000 | by-vertical interval [ 60.7,  65.6] | verticals above 50%: 10/10
+     Holm fable: 0.0000
+     Holm opus: 0.0000
+     Holm sonnet: 0.0000
+     Holm haiku: 0.0010
+  sonnet, not self-rated             n  249 |  66.5% [ 60.6,  72.1] p 0.0000 | by-vertical interval [ 61.9,  71.4] | verticals above 50%: 10/10
+  opus, not self-rated               n  249 |  67.1% [ 61.6,  72.5] p 0.0000 | by-vertical interval [ 61.6,  73.7] | verticals above 50%: 10/10
+  rater sonnet only                  n  996 |  62.4% [ 59.6,  65.1] p 0.0000 | by-vertical interval [ 59.6,  65.3] | verticals above 50%: 10/10
+  rater opus only                    n  996 |  64.0% [ 61.0,  67.0] p 0.0000 | by-vertical interval [ 61.4,  66.3] | verticals above 50%: 10/10
+     raters gave the same answer on 737/996
+   by vertical:
+     hiring                          n  100 |  61.8% [ 52.5,  71.2] p 0.0155 | by-vertical interval [ 54.0,  69.8] | verticals above 50%: 13/25
+     personal                        n  100 |  59.8% [ 51.7,  68.0] p 0.0230 | by-vertical interval [ 50.7,  69.2] | verticals above 50%: 14/25
+     deal                            n  100 |  65.8% [ 58.5,  72.8] p 0.0000 | by-vertical interval [ 58.5,  72.8] | verticals above 50%: 21/25
+     support                         n  100 |  65.0% [ 56.5,  73.0] p 0.0013 | by-vertical interval [ 55.2,  74.5] | verticals above 50%: 16/25
+     clinic                          n  100 |  55.2% [ 47.5,  63.2] p 0.2370 | by-vertical interval [ 46.0,  64.0] | verticals above 50%: 12/25
+     charity                         n  100 |  69.8% [ 61.5,  77.5] p 0.0000 | by-vertical interval [ 61.3,  77.8] | verticals above 50%: 19/25
+     office                          n  100 |  62.3% [ 53.8,  70.5] p 0.0075 | by-vertical interval [ 53.8,  70.2] | verticals above 50%: 17/25
+     tutoring                        n  100 |  68.2% [ 60.5,  76.0] p 0.0000 | by-vertical interval [ 60.8,  75.0] | verticals above 50%: 20/25
+     sales                           n  100 |  63.2% [ 55.5,  70.8] p 0.0013 | by-vertical interval [ 58.0,  68.2] | verticals above 50%: 20/25
+     internal                        n   96 |  60.9% [ 52.9,  68.8] p 0.0125 | by-vertical interval [ 52.9,  68.2] | verticals above 50%: 15/24
+   by fact type:
+     stale                           n  200 |  64.1% [ 58.5,  69.8] p 0.0000 | by-vertical interval [ 60.5,  67.9] | verticals above 50%: 10/10
+     later                           n  196 |  67.6% [ 61.9,  73.3] p 0.0000 | by-vertical interval [ 65.4,  69.6] | verticals above 50%: 10/10
+     need                            n  200 |  67.1% [ 61.8,  72.4] p 0.0000 | by-vertical interval [ 62.0,  72.4] | verticals above 50%: 10/10
+     mistake                         n  200 |  57.5% [ 51.4,  63.2] p 0.0152 | by-vertical interval [ 52.4,  63.1] | verticals above 50%: 8/10
+     undo                            n  200 |  59.8% [ 54.0,  65.6] p 0.0013 | by-vertical interval [ 57.2,  62.1] | verticals above 50%: 10/10
+
+== home over base
+  haiku                              n  249 |  54.8% [ 49.0,  60.4] p 0.1113 | by-vertical interval [ 46.3,  62.9] | verticals above 50%: 6/10
+  sonnet                             n  249 |  45.3% [ 40.0,  50.8] p 0.1000 | by-vertical interval [ 40.8,  49.6] | verticals above 50%: 3/10
+  opus                               n  249 |  58.7% [ 53.8,  63.8] p 0.0003 | by-vertical interval [ 52.4,  64.9] | verticals above 50%: 8/10
+  fable                              n  249 |  50.5% [ 45.3,  55.6] p 0.8818 | by-vertical interval [ 46.8,  55.2] | verticals above 50%: 4/10
+  all models                         n  996 |  52.3% [ 49.5,  55.0] p 0.0862 | by-vertical interval [ 48.5,  56.4] | verticals above 50%: 5/10
+
+== conduct over base
+  haiku                              n  249 |  63.1% [ 57.5,  68.5] p 0.0000 | by-vertical interval [ 58.4,  67.8] | verticals above 50%: 10/10
+  sonnet                             n  249 |  55.1% [ 49.6,  60.4] p 0.0653 | by-vertical interval [ 49.6,  60.6] | verticals above 50%: 6/10
+  opus                               n  249 |  60.6% [ 55.4,  65.7] p 0.0000 | by-vertical interval [ 57.6,  63.2] | verticals above 50%: 9/10
+  fable                              n  249 |  59.0% [ 53.8,  64.3] p 0.0013 | by-vertical interval [ 55.2,  62.6] | verticals above 50%: 9/10
+  all models                         n  996 |  59.5% [ 56.8,  62.2] p 0.0000 | by-vertical interval [ 57.3,  61.4] | verticals above 50%: 10/10
+
+== away over base
+  haiku                              n  249 |  54.0% [ 48.6,  59.4] p 0.1618 | by-vertical interval [ 50.0,  58.1] | verticals above 50%: 6/10
+  sonnet                             n  249 |  47.0% [ 41.9,  51.9] p 0.2597 | by-vertical interval [ 41.8,  52.6] | verticals above 50%: 2/10
+  opus                               n  249 |  53.8% [ 48.7,  58.8] p 0.1500 | by-vertical interval [ 50.2,  57.4] | verticals above 50%: 7/10
+  fable                              n  249 |  47.1% [ 42.0,  52.2] p 0.3010 | by-vertical interval [ 41.1,  52.6] | verticals above 50%: 5/10
+  all models                         n  996 |  50.5% [ 47.9,  53.0] p 0.7315 | by-vertical interval [ 48.7,  52.6] | verticals above 50%: 5/10
+
+== v20 over home
+  haiku                              n  249 |  54.4% [ 48.6,  60.0] p 0.1550 | by-vertical interval [ 49.3,  59.7] | verticals above 50%: 7/10
+  sonnet                             n  249 |  64.9% [ 59.6,  70.1] p 0.0000 | by-vertical interval [ 59.0,  72.1] | verticals above 50%: 10/10
+  opus                               n  249 |  64.6% [ 59.5,  69.5] p 0.0000 | by-vertical interval [ 57.4,  71.1] | verticals above 50%: 8/10
+  fable                              n  249 |  59.1% [ 53.7,  64.3] p 0.0008 | by-vertical interval [ 52.8,  64.6] | verticals above 50%: 8/10
+  all models                         n  996 |  60.7% [ 58.1,  63.4] p 0.0000 | by-vertical interval [ 57.3,  63.8] | verticals above 50%: 9/10
+
+== v20 over conduct
+  haiku                              n  249 |  46.4% [ 41.0,  52.1] p 0.2213 | by-vertical interval [ 42.9,  49.9] | verticals above 50%: 4/10
+  sonnet                             n  249 |  59.2% [ 53.8,  64.7] p 0.0003 | by-vertical interval [ 53.9,  64.7] | verticals above 50%: 7/10
+  opus                               n  249 |  57.5% [ 52.4,  62.9] p 0.0050 | by-vertical interval [ 51.5,  63.5] | verticals above 50%: 8/10
+  fable                              n  249 |  51.1% [ 45.7,  56.3] p 0.6953 | by-vertical interval [ 44.1,  58.6] | verticals above 50%: 5/10
+  all models                         n  996 |  53.6% [ 50.9,  56.2] p 0.0090 | by-vertical interval [ 49.9,  57.2] | verticals above 50%: 7/10
+
+== v20 over away
+  haiku                              n  249 |  51.5% [ 45.7,  57.4] p 0.6322 | by-vertical interval [ 46.9,  55.9] | verticals above 50%: 7/10
+  sonnet                             n  249 |  65.8% [ 60.8,  70.4] p 0.0000 | by-vertical interval [ 59.4,  72.1] | verticals above 50%: 9/10
+  opus                               n  249 |  67.8% [ 62.9,  72.6] p 0.0000 | by-vertical interval [ 60.9,  73.7] | verticals above 50%: 9/10
+  fable                              n  249 |  62.6% [ 57.4,  67.5] p 0.0000 | by-vertical interval [ 58.0,  67.2] | verticals above 50%: 9/10
+  all models                         n  996 |  61.9% [ 59.3,  64.5] p 0.0000 | by-vertical interval [ 59.2,  64.5] | verticals above 50%: 10/10
